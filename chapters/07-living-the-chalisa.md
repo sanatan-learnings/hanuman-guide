@@ -1,4 +1,4 @@
-# Part 7 — Living the Hanuman Chalisa
+# Part 6 — Learning from Hanuman Ji in everyday life
 
 > Working outline — reflection and session resources.
 
@@ -12,7 +12,7 @@ Interactive companion: [https://hanumanji.ai/](https://hanumanji.ai/) — explor
 
 # Appendix — Pending session resources
 
-Outline to develop: verse-by-verse worksheet; Sanskrit/Awadhi pronunciation and transliteration guide; selected edition and verse-number crosswalk; facilitator prompts and source-checked story cards. Parts 5–6 are published reading companions; Part 7 remains in development.
+Outline to develop: verse-by-verse worksheet; Sanskrit/Awadhi pronunciation and transliteration guide; selected edition and verse-number crosswalk; facilitator prompts and source-checked story cards. Parts 4–5 are published reading companions; Part 6 remains in development.
 
 ---
 

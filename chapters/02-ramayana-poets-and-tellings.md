@@ -1,8 +1,8 @@
-# Part 2 — The Ramayana: Its Poets and Tellings
+# Part 2 — Hanuman Ji in the Ramayana: the story and its tellings
 
 ## Why do we sometimes hear different versions of Shri Ram’s story?
 
-Perhaps you have heard an episode from family, watched it on screen, or encountered it while exploring the Hanuman Chalisa—and then heard it told differently elsewhere. Where do these accounts come from?
+Perhaps you first met Hanuman Ji through a story told at home, a screen adaptation or the Hanuman Chalisa. Then you encountered a different telling of the same episode. Where do these accounts of his life and service to Shri Ram come from? This chapter introduces the Ramayana tellings that help us understand his story.
 
 ## How does this connect with me?
 
@@ -65,7 +65,7 @@ Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They 
 
 Goswami Tulsidas composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
-For the fuller story of his life, Ratnavali’s influence, Hanuman Ji’s guidance and the background of the devotional works associated with him, see [Part 4 — Goswami Tulsidas: life and spiritual journey](04-goswami-tulsidas.md). The **Hanuman Chalisa** is also traditionally attributed to him.
+For the fuller story of his life, Ratnavali’s influence, Hanuman Ji’s guidance and the background of the devotional works associated with him, see [Part 3 — Tulsidas and Hanuman Ji: a relationship of devotion](04-goswami-tulsidas.md). The **Hanuman Chalisa** is also traditionally attributed to him.
 
 ### What inspired Tulsidas to write the Ramcharitmanas?
 
@@ -73,9 +73,9 @@ For the fuller story of his life, Ratnavali’s influence, Hanuman Ji’s guidan
 
 He also recalls hearing the story from his guru as a child and coming to understand it through repeated listening. His composition draws on the Ramayana and other sacred sources, giving the story a fresh expression in Awadhi. Writing in a spoken language allowed people beyond Sanskrit-learning circles to hear, sing and reflect on it.
 
-Later devotional biographies add accounts of divine guidance and his turn toward Ram bhakti. Part 4 explores those life stories; here, his own statement helps us understand his purpose as a poet.
+Later devotional biographies add accounts of divine guidance and his turn toward Ram bhakti. Part 3 explores those life stories; here, his own statement helps us understand his purpose as a poet.
 
-The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Part 5](05-understanding-the-hanuman-chalisa.md) introduces the prayer’s structure.
+The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the prayer’s structure.
 
 ## How does the story unfold? The seven Kandas
 
@@ -130,7 +130,7 @@ Choose one question to reflect on privately or discuss:
 
 </details>
 
-Continue to [Goswami Tulsidas](04-goswami-tulsidas.md) to meet the poet whose devotion gave expression to the Hanuman Chalisa.
+Continue to [Tulsidas and Hanuman Ji: a relationship of devotion](04-goswami-tulsidas.md) to meet the poet whose devotion gave expression to the Hanuman Chalisa.
 
 ## Sources and Further Reading
 
@@ -139,7 +139,7 @@ Continue to [Goswami Tulsidas](04-goswami-tulsidas.md) to meet the poet whose de
 
 Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,388 chaupais, 1,172 dohas, 87 sorathas, 208 chhands and 47 shlokas. This edition- and counting-dependent breakdown is retained as an unverified reference note, rather than a universal exact total.
 
-Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. [Part 5](05-understanding-the-hanuman-chalisa.md) introduces the Chalisa’s poetic forms and structure.
+Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. [Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the Chalisa’s poetic forms and structure.
 
 </details>
 
@@ -178,4 +178,4 @@ The traditional breakdown is *iti* (“thus”), *ha* (“indeed”) and *asa* (
 
 ---
 
-[Start here](../README.md) · [Previous chapter: Who is Hanuman Ji?](03-who-is-hanumanji.md) · [Next chapter: Goswami Tulsidas](04-goswami-tulsidas.md)
+[Start here](../README.md) · [Previous chapter: Meet Hanuman Ji](03-who-is-hanumanji.md) · [Next chapter: Tulsidas and Hanuman Ji: a relationship of devotion](04-goswami-tulsidas.md)
