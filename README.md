@@ -4,30 +4,27 @@
 
 ## Stories, scriptures and the context behind the prayers
 
-Hanuman Guide explores Hanumanji’s stories, devotion to Shri Ram and the scriptural and devotional traditions that help us understand the prayers dedicated to him. It is designed for a conversation with Gen Z, welcoming both familiar readers and those encountering these stories for the first time.
+Hanuman Guide explores Hanuman Ji’s stories, devotion to Shri Ram and the scriptural and devotional traditions that help us understand the prayers dedicated to him. It is designed for a conversation with Gen Z, welcoming both familiar readers and those encountering these stories for the first time.
 
-The guide brings together shared **Foundations** and **text-specific reading paths** for exploring Hanumanji’s stories, prayers and devotional traditions. Foundations covers yugas and Ramayana chronology, the Ramayana’s poets and tellings, Hanumanji’s life and Tulsidas’s devotional journey.
+The guide brings together a shared **Start here** introduction and **text-specific reading paths** for exploring Hanuman Ji’s stories, prayers and devotional traditions. Start here introduces Hanuman Ji’s life, the Ramayana’s poets and tellings, and Tulsidas’s devotional journey. Yugas and chronology are optional background.
 
-**Hanuman Chalisa is the first reading path**, introducing the prayer and leading readers through its verses using Hanumanji.ai’s English explanations. Reading paths for other texts dedicated to Hanumanji are planned and will build on the shared Foundations.
+**Hanuman Chalisa is the first reading path**, introducing the prayer and leading readers through its verses using Hanumanji.ai’s English explanations. Reading paths for other texts dedicated to Hanuman Ji are planned and will build on the shared introduction.
 
 ## Why the background matters
 
-Learning about Hanumanji’s childhood, teachers and service to Shri Ram helps us understand the names and stories recalled in devotional texts. Learning about Valmiki, Tulsidas and different Ramayana tellings helps us recognize where those accounts come from and why they sometimes differ.
+Learning about Hanuman Ji’s childhood, teachers and service to Shri Ram helps us understand the names and stories recalled in devotional texts. Learning about Valmiki, Tulsidas and different Ramayana tellings helps us recognize where those accounts come from and why they sometimes differ.
 
 Questions about yugas and Ramayana dating help readers understand different frameworks and ask informed questions. Devotional traditions, textual accounts, modern proposals and established historical evidence are distinguished respectfully throughout.
 
 ## How to explore this guide
 
-Begin with Foundations or go directly to the Hanuman Chalisa path and return to the background when useful. You can also read the existing chapters in their numbered order.
+New to the subject? Start with Hanuman Ji, then explore the Ramayana and Tulsidas before entering the Chalisa reading path. Return to optional background whenever a question interests you.
 
-### Foundations · Parts 1–4
+### Start here
 
-Explore the chronology and tellings of the Ramayana, Hanumanji’s origins and Ram bhakti, and Tulsidas’s life and devotional journey.
-
-- [Part 1 — Yugas & chronology](chapters/01-yugas-and-chronology.md)
-- [Part 2 — The Ramayana: Its Poets and Tellings](chapters/02-ramayana-poets-and-tellings.md)
-- [Part 3 — Who is Hanumanji?](chapters/03-who-is-hanumanji.md)
-- [Part 4 — Goswami Tulsidas: life and spiritual journey](chapters/04-goswami-tulsidas.md)
+- [Who is Hanuman Ji?](chapters/03-who-is-hanumanji.md)
+- [The Ramayana: Its Poets and Tellings](chapters/02-ramayana-poets-and-tellings.md)
+- [Goswami Tulsidas: life and spiritual journey](chapters/04-goswami-tulsidas.md)
 
 ### Hanuman Chalisa · Parts 5–7
 
@@ -37,11 +34,15 @@ Explore the prayer’s language and structure, then join a guided walkthrough of
 - [Part 6 — A guided journey through the Hanuman Chalisa](chapters/06-interactive-exploration.md)
 - [Part 7 — Living the Chalisa](chapters/07-living-the-chalisa.md) — **in development**, with planned reflection and service activities.
 
-Read the website’s [Learn hub](https://hanumanji.ai/learn/?lang=en) for Foundations and text paths, or open the [Hanuman Chalisa path](https://hanumanji.ai/learn/hanuman-chalisa/?lang=en).
+### Optional background
+
+- [Yugas & chronology](chapters/01-yugas-and-chronology.md) — explore traditional timelines and modern proposals when you want more context.
+
+Read the website’s [Learn hub](https://hanumanji.ai/learn/?lang=en) for the introduction and text paths, or open the [Hanuman Chalisa path](https://hanumanji.ai/learn/hanuman-chalisa/?lang=en).
 
 ## Feedback
 
-Share questions, suggested corrections and source references in [GitHub Issues](https://github.com/sanatan-learnings/hanuman-guide/issues). Please identify the chapter and passage. Contributions can be proposed through a pull request. See the [editorial guide](docs/editorial-guide.md) for our chapter structure and approach. Contributors should keep shared Foundations distinct from text-specific paths and propose chapter changes here before updating the website’s pinned snapshots.
+Share questions, suggested corrections and source references in [GitHub Issues](https://github.com/sanatan-learnings/hanuman-guide/issues). Please identify the chapter and passage. Contributions can be proposed through a pull request. See the [editorial guide](docs/editorial-guide.md) for our chapter structure and approach. Contributors should keep the shared introduction distinct from text-specific paths and propose chapter changes here before updating the website’s pinned snapshots.
 
 ## License
 

@@ -12,7 +12,7 @@ Interactive companion: [https://hanumanji.ai/](https://hanumanji.ai/) — explor
 
 # Appendix — Pending session resources
 
-Outline to develop: verse-by-verse worksheet; Sanskrit/Awadhi pronunciation and transliteration guide; selected edition and verse-number crosswalk; facilitator prompts and source-checked story cards. Parts 5–7 retain their working outlines; Part 5’s full commentary remains the next major writing stage.
+Outline to develop: verse-by-verse worksheet; Sanskrit/Awadhi pronunciation and transliteration guide; selected edition and verse-number crosswalk; facilitator prompts and source-checked story cards. Parts 5–6 are published reading companions; Part 7 remains in development.
 
 ---
 
