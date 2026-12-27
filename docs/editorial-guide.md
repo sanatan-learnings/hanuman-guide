@@ -4,7 +4,7 @@ This guide describes how to develop *Hanuman Guide — Ancient Wisdom for Modern
 
 ## Purpose and audience
 
-Help Gen Z readers understand Hanuman Ji’s stories, scriptural background, devotion and relevance to their lives. Shared Foundations introduces the background; text-specific paths connect it to particular prayers. The current reading path covers the Hanuman Chalisa. Welcome readers who already recite it and those encountering it for the first time.
+Help Gen Z readers understand Hanuman Ji’s stories, scriptural background, devotion and relevance to their lives. The shared introduction provides the background; text-specific paths connect it to particular prayers. The current reading path covers the Hanuman Chalisa. Welcome readers who already recite it and those encountering it for the first time.
 
 Keep Hanuman Ji’s devotion to Shri Ram at the heart of the guide. Personal reflection grows from the text and its devotional setting. Explain how learning can inform everyday choices while preserving the meaning of bhakti, seva and samarpan.
 
@@ -39,7 +39,7 @@ Use the following sequence as a flexible editorial pattern. Adapt its length and
 3. **Build understanding step by step.** Establish context before detail. Define unfamiliar terms at first use, and make the relationship between ideas clear. Use short sections that answer one question at a time.
 4. **Use graphics where they clarify.** A visual should explain a sequence, relationship or comparison. Place it beside the relevant explanation, provide useful alternative text and preserve readable labels. Remove tables or paragraphs that merely repeat it, while retaining unique context and sources.
 5. **Acknowledge interpretations and open questions where relevant.** Distinguish what a text says, how a tradition understands it, what a researcher proposes and what historical evidence supports. State a material limitation clearly; avoid repeating the same qualification throughout the chapter.
-6. **Connect the learning with Ram bhakti and the relevant text.** In the existing Chalisa path, return to the Chalisa. Foundations may use its existing Chalisa connections as examples; future connections to other texts need their own source review. Connect the background to a relevant verse or theme. Explain the verse in plain language and identify its source. Distinguish a contemporary application from the verse’s literal meaning.
+6. **Connect the learning with Ram bhakti and the relevant text.** In the existing Chalisa path, return to the Chalisa. The shared introduction may use its existing Chalisa connections as examples; future connections to other texts need their own source review. Connect the background to a relevant verse or theme. Explain the verse in plain language and identify its source. Distinguish a contemporary application from the verse’s literal meaning.
 7. **Invite reflection and a small action.** Use the section title **Reflection and Connection**. Offer a few open questions, including a personal connection, and a manageable action where appropriate. Allow readers to reflect privately or discuss; do not prescribe an emotional or devotional response.
 8. **Offer deeper exploration.** Use the separate section title **Sources and Further Reading** for references and optional background; keep personal questions in Reflection and Connection. Keep detailed references, attribution notes and optional technical material in expandable sections at the end. Keep an essential explanation or qualification visible beside the claim or graphic it affects.
 
@@ -86,7 +86,7 @@ Read the chapter as someone new to the subject:
 - Can the reader explain why this matters to them?
 - Are unfamiliar terms defined and ideas introduced in a logical order?
 - Are textual claims, interpretations and applications distinguishable?
-- Does the chapter connect naturally to devotion and the relevant text, with its Foundations or text-specific scope clear?
+- Does the chapter connect naturally to devotion and the relevant text, with its introductory or text-specific scope clear?
 - Are reflection questions open and any proposed action practical?
 - Do source links, chapter navigation, graphics and expandable sections work?
 - Have repeated explanations been trimmed without losing unique information?
