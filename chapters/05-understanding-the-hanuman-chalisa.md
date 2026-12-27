@@ -92,7 +92,7 @@ Return to the complete prayer after exploring individual verses. Choose one ques
 
 **A small step:** revisit one verse during the week and read its Practical Application on Hanumanji.ai. Choose one suggestion that fits your circumstances, try it, and notice how its connection to the verse affects your understanding. If it fits your practice, include the verse in a complete recitation.
 
-Continue to [Part 6 — A guided journey through the Hanuman Chalisa](06-interactive-exploration.md) for a facilitated walkthrough of the whole prayer, or [Part 7 — Living the Chalisa](07-living-the-chalisa.md) for personal practice.
+Continue to [Part 6 — A guided journey through the Hanuman Chalisa](06-interactive-exploration.md) for a facilitated walkthrough of the whole prayer. [Part 7 — Living the Chalisa](07-living-the-chalisa.md) is in development.
 
 ## Sources and Further Reading
 
