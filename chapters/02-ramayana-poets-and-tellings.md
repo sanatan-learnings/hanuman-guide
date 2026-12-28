@@ -26,7 +26,7 @@ Both Valmiki Ramayana and Ramcharitmanas traditionally have **seven Kandas**, or
 
 The sixth Kanda is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** brings Hanuman Ji’s courage, discernment and service to Shri Ram into focus.
 
-**A note on Uttara Kanda:** Both works traditionally have seven Kandas. In Valmiki Ramayana, Uttara Kanda is included in the received text and the critical edition, but its place in the earliest composition is debated; most textual scholars regard it as later than the central five Kandas. Ramcharitmanas has its own established Uttara Kanda, with substantially different content.
+**A note on Uttara Kanda:** Both works traditionally have seven Kandas. In Valmiki Ramayana, Uttara Kanda is included in the received text and the [Critical Edition](#ramayana-critical-edition), but its place in the earliest composition is debated; most textual scholars regard it as later than the central five Kandas. Ramcharitmanas has its own established Uttara Kanda, with substantially different content.
 
 <details>
 <summary>Read the seven-Kanda summaries as text</summary>
@@ -91,6 +91,13 @@ Brahma asks Valmiki to compose Shri Ram’s story and blesses him with knowledge
 In the epic’s account, Valmiki teaches the poem to Lava and Kusha, who learn it for musical recitation. They perform before audiences, including Shri Ram and his assembly ([Bala Kanda, sarga 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm)).
 
 Many scholars understand oral composition and transmission as central to the Ramayana’s early development. When it was first written down remains uncertain, and scholars differ on how early writing played a role. Recitation continued alongside manuscript copying; the story is still shared through performance today. See [Robert Goldman’s explanation of the recitation tradition](https://orias.berkeley.edu/resources-teachers/monomyth-heros-journey-project/ramayana) and [Naina Dayal’s discussion of oral performance and the scholarly debate](https://www.sahapedia.org/the-premier-performances-of-the-r%C4%81m%C4%81ya%E1%B9%87a-of-v%C4%81lm%C4%ABki).
+
+<details id="ramayana-critical-edition">
+<summary>What is the Critical Edition?</summary>
+
+Scholars at the Oriental Institute in Baroda compared manuscripts of Valmiki Ramayana to reconstruct an early form of the text and document variant readings. The seven-volume Critical Edition was published between 1960 and 1975. It is a scholarly reconstruction, rather than a surviving manuscript written by Valmiki himself. See [the translators’ explanation of the edition and its methods](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=7).
+
+</details>
 
 ## Ramcharitmanas (रामचरितमानस)
 
