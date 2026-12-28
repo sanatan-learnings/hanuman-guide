@@ -112,6 +112,23 @@ Later devotional biographies add accounts of divine guidance and his turn toward
 
 The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the prayer’s structure.
 
+## Other Ramayana tellings to explore
+
+Valmiki Ramayana and Ramcharitmanas belong to a wider tradition. These works offer further ways to explore Shri Ram’s story and Hanuman Ji’s place in it:
+
+- **Adhyatma Ramayana — Sanskrit:** emphasizes Shri Ram’s divine nature, devotion and spiritual knowledge. Its opening includes Sita’s instruction to Hanuman Ji about Shri Ram’s true nature. See [Bala Kanda 1.29–32](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.pdf#page=5).
+- **Kamba Ramayanam, also called Ramavataram — Tamil, by Kamban:** a major Tamil poetic telling of Shri Ram’s story. See [the Humanities Institute’s introduction to Kamban and his epic](https://humanitiesinstitute.org/__static/40a982122b9cd56d4b111e8982cd524c/31-kampan%282%29.pdf).
+- **Krittivasi Ramayana — Bengali, by Krittibas Ojha:** an influential Bengali telling that brought the Sanskrit epic into Bengali verse. See [Banglapedia’s account of Krittibas and his Ramayana](https://en.banglapedia.org/index.php/Krittivas_Ojha).
+- **Adhyatma Ramayanam Kilippattu — Malayalam, by Ezhuthachan:** a devotional adaptation drawing on the Sanskrit Adhyatma Ramayana, using a parrot as narrator. It is a distinct Malayalam work, despite the similar title. See [the University of Calicut study of its Sanskrit source](https://scholar.uoc.ac.in/bitstream/handle/20.500.12818/1138/488_Gopikrishnan.pdf?isAllowed=y&sequence=1#page=131) and [Translation Today on its narrative form, printed p. 42](https://www.ntm.org.in/download/ttvol/Volume5/Translation%20Today%20Vol.5%2C%20No.1%20%26%202%2C%202008.pdf#page=51).
+
+<details>
+<summary>Explore more tellings</summary>
+
+- **Madhava Kandali’s Assamese Ramayana:** an important Assamese verse telling. See [the Sahitya Akademi account of Kandali’s work and its later continuation](https://sahitya-akademi.gov.in/publications/pdf/madhavadeva_english.pdf#page=14).
+- **Ramakien — Thai:** Thailand’s telling of the Ramayana draws on several traditions and has its own characterizations and episodes. See [Thailand Foundation’s introduction](https://thailandfoundation.or.th/ramakien-thailands-national-epic/).
+
+</details>
+
 ## How do the two tellings differ?
 
 Valmiki’s epic gives extensive attention to Shri Ram’s duties, relationships and difficult choices. Tulsidas foregrounds Ram bhakti—devotion to Shri Ram—and divine grace. Both works explore dharma and devotion and portray Shri Ram’s divinity; the contrast is one of emphasis. See [Goldman and Goldman’s discussion of Shri Ram’s character](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=19) and [Lutgendorf’s account of the devotional retelling](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html).
@@ -143,13 +160,17 @@ Begin with the storytellers, then follow the broad story sequence. Later recolle
 | --- | --- | --- |
 | **How is Sita’s fire episode understood?** | Ravan abducts Sita herself. After the war, Agni brings her from the fire and attests to her purity.<br>Sources: [Aranya Kanda, sarga 49](https://www.valmikiramayan.net/utf8/aranya/sarga49/aranyasans49.htm) and [Yuddha Kanda 118.1–10](https://www.valmikiramayan.net/utf8/yuddha/sarga118/yuddhasans118.htm). | Before the abduction, Sita enters the fire’s protection and leaves her shadow form, which Ravan abducts. After the war, Agni restores Sita to Shri Ram.<br>Sources: [Aranya Kanda, the chaupais after doha 23](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=18) and [Lanka Kanda 108–109](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas6_i.pdf#page=51). |
 | **Lakshman Rekha** | No protective line is described when Lakshmana leaves Sita and Ravan approaches.<br>Sources: Aranya Kanda, [sarga 45](https://www.valmikiramayan.net/utf8/aranya/sarga45/aranyaroman45.htm) and [46](https://www.valmikiramayan.net/utf8/aranya/sarga46/aranyaroman46.htm). | Its drawing is not narrated in [the departure scene after Aranya Kanda, doha 27](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=20). Mandodari later explicitly mentions the line drawn by Shri Ram’s younger brother that Ravan could not cross.<br>Sources: [Lanka Kanda, the chaupai after doha 35b](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas6_i.pdf#page=17). |
-| **Shabari’s offering and teachings** | Shabari offers gathered forest produce, and Shri Ram asks about her spiritual discipline and service to her teachers. No prior tasting or biting of the fruit is described.<br>Sources: [Aranya Kanda 74.7–17](https://www.valmikiramayan.net/utf8/aranya/sarga74/aranyasans74.htm). | She offers roots and fruits, which Shri Ram eats with love; no prior tasting by Shabari is described here either. Shri Ram also teaches her **Navadha Bhakti**, the nine forms of devotion.<br>Sources: [Aranya Kanda 34–36 and the intervening chaupais](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=24). |
+| **Shabari’s offering and teachings** | Shabari offers gathered forest produce, and Shri Ram asks about her spiritual discipline and service to her teachers.<br>Sources: [Aranya Kanda 74.7–17](https://www.valmikiramayan.net/utf8/aranya/sarga74/aranyasans74.htm). | She offers roots and fruits, which Shri Ram eats with love. Shri Ram also teaches her **Navadha Bhakti**, the nine forms of devotion.<br>Sources: [Aranya Kanda 34–36 and the intervening chaupais](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=24). |
+
+**Shabari’s berries:** Neither Valmiki Ramayana nor Ramcharitmanas explicitly describes her tasting or biting each fruit before offering it. Both describe an offering; the familiar tasting detail belongs to the wider retelling tradition.
 
 ### Meeting Shri Ram
 
 | What to notice | Valmiki Ramayana | Ramcharitmanas |
 | --- | --- | --- |
 | **How does Hanuman Ji first meet Shri Ram?** | Hanuman Ji approaches in an ascetic’s guise as Sugriv’s emissary. Shri Ram praises his scriptural learning, grammar and measured speech.<br>Sources: [Kishkindha Kanda, sarga 3](https://www.valmikiramayan.net/utf8/kish/sarga3/kishkindhasans3.htm). | Hanuman Ji approaches in a Brahmin’s form. On recognizing Shri Ram, he falls at his feet in devotion; Shri Ram lifts and embraces him.<br>Sources: [Kishkindha Kanda, the opening chaupais through doha 3](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas4_i.pdf#page=2). |
+
+Both accounts portray Hanuman Ji’s intelligence and devotion; each brings different qualities into focus.
 
 ### Hanuman Ji in Lanka
 
@@ -166,6 +187,12 @@ Begin with the storytellers, then follow the broad story sequence. Later recolle
 
 Passage numbers follow the linked editions.
 
+## From text to screen
+
+[Ramayana: The Legend of Prince Rama (1993)](https://momofilms.com/films/ramayana) is an Indo-Japanese animated film that brings the epic to the screen. Like a stage performance or family retelling, a film selects and reshapes episodes for its audience.
+
+**Try a comparison:** Choose a scene involving Hanuman Ji and read the corresponding passage in one of the tellings linked above. What does the adaptation keep, omit or change? How do those choices shape your understanding of his character?
+
 ## Reflection and Connection
 
 After exploring these tellings, consider how stories of Hanuman Ji shape your understanding of courage, devotion and service.
@@ -176,7 +203,7 @@ Choose one question to reflect on privately or discuss:
 2. **Compassion becoming action:** Valmiki’s compassion finds expression in poetry. When has someone else’s suffering moved you to create, speak up or help?
 3. **Passing the story on:** What would you want someone younger than you to understand about Hanuman Ji—and how would you share it?
 
-**A small step:** choose a familiar episode involving Hanuman Ji and identify which Ramayana telling or devotional tradition it comes from. Share one detail you learned about its source.
+**A small step:** Share one detail you learned about Hanuman Ji, naming the telling it comes from.
 
 <details>
 <summary>More questions to explore</summary>
