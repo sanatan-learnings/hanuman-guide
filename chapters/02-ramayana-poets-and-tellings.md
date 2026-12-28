@@ -112,15 +112,18 @@ Later devotional biographies add accounts of divine guidance and his turn toward
 
 The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the prayer’s structure.
 
-## One episode, two tellings: Shri Ram’s ring
+## How do the two tellings differ?
 
-In both works, Hanuman Ji brings Shri Ram’s ring to Sita. The sequence of their meeting differs:
+The differences involve how the story is told as well as the sequence and emphasis of particular episodes. These examples give us places to look more closely:
 
-| Valmiki Ramayana | Ramcharitmanas |
-| --- | --- |
-| Hanuman Ji and Sita have already spoken when he shows her the ring to strengthen her confidence in him as Shri Ram’s messenger. See Sundara Kanda, [sarga 35](https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga35/sundararoman35.htm) and [36.1–4](https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga36/sundararoman36.htm). | Hanuman Ji drops the ring, and Sita picks it up and recognizes it. He then begins speaking about Shri Ram. See Sundara Kanda, [soratha 12 and the following chaupais](https://maanasa.org/ramcharitmanas/sundar-kand/sita-hanuman). |
+| What to notice | Valmiki Ramayana | Ramcharitmanas |
+| --- | --- | --- |
+| **Who tells the story?** | Its opening presents Valmiki teaching the poem to Lava and Kusha, who perform it before audiences, including Shri Ram. See [Bala Kanda, sarga 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm). | The story unfolds through interwoven conversations, including Shiva with Parvati and the crow-sage Kakbhushundi with Garuda. See [Lutgendorf’s explanation of the four narrative frames, pp. 23–27](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html). |
+| **When does Sita receive Shri Ram’s ring?** | Hanuman Ji and Sita have already spoken when he shows her the ring to strengthen her confidence in him as Shri Ram’s messenger. See Sundara Kanda, [sarga 35](https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga35/sundararoman35.htm) and [36.1–4](https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga36/sundararoman36.htm). | Hanuman Ji drops the ring, and Sita picks it up and recognizes it. He then begins speaking about Shri Ram. See Sundara Kanda, [soratha 12 and the following chaupais](https://maanasa.org/ramcharitmanas/sundar-kand/sita-hanuman). |
+| **What leads into the destruction of the grove?** | After finding Sita, Hanuman Ji decides to provoke a response and assess the enemy’s strength by damaging the grove. See [Sundara Kanda 41.1–15](https://www.valmikiramayan.net/utf8/sundara/sarga41/sundararoman41.htm). | Hanuman Ji tells Sita he is hungry and receives permission to eat fruit. He then enters the grove, eats, breaks trees and fights the guards. See [Sundara Kanda, the chaupais before doha 17 through doha 18](https://sanskritdocuments.org/doc_z_otherlang_hindi/sundarakaaNDa.pdf#page=9). |
+| **What does Uttara Kanda cover?** | It continues with Sita’s exile, Lava and Kusha, Sita’s return to the earth and Shri Ram’s final departure. See [the translators’ Uttara Kanda overview](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=18). | It describes Shri Ram’s reign and develops extended teachings on devotion, including Kakbhushundi’s dialogue with Garuda. It does not narrate Sita’s return to the earth or Shri Ram’s final departure. See [Lutgendorf’s discussion of the epilogue, pp. 27–29 and accompanying notes](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html). |
 
-The shared event is familiar, but each telling unfolds the encounter differently. Checking the passage helps us recognize which account we have heard.
+Passage numbers follow the linked editions. Reading a familiar episode in both works helps us recognize each telling’s choices and avoid blending their details into a single account.
 
 ## Reflection and Connection
 
