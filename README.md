@@ -6,7 +6,7 @@
 
 Hanuman Guide explores Hanuman Ji’s stories, devotion to Shri Ram and the scriptural and devotional traditions that help us understand the prayers dedicated to him. It is designed for a conversation with Gen Z, welcoming both familiar readers and those encountering these stories for the first time.
 
-The guide brings together a shared **Start here** introduction and **text-specific reading paths** for exploring Hanuman Ji’s stories, prayers and devotional traditions. Start here introduces Hanuman Ji’s life, the Ramayana’s poets and tellings, and Tulsidas’s devotional journey. Yugas and chronology are optional background.
+The guide brings together a shared **Start here** introduction and **text-specific reading paths** for exploring Hanuman Ji’s stories, prayers and devotional traditions. Start here introduces Hanuman Ji’s life, the Ramayana’s poets and tellings, and Hanuman Ji’s relationship with devotees through Tulsidas. Yugas and chronology are optional background.
 
 **Hanuman Chalisa is the first reading path**, introducing the prayer and leading readers through its verses using Hanumanji.ai’s English explanations. Reading paths for other texts dedicated to Hanuman Ji are planned and will build on the shared introduction.
 
