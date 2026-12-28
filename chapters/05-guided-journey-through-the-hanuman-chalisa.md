@@ -32,7 +32,7 @@ The groups below organize the session, following Part 4's reading route. They ar
 - [Opening doha 1 — Invocation to the Guru](https://hanumanji.ai/chalisa/doha-01/?lang=en): explore the image of preparing the mind and heart. **Ask:** What helps you become ready to listen and learn?
 - [Opening doha 2 — Prayer to Hanuman Ji](https://hanumanji.ai/chalisa/doha-02/?lang=en): consider the request for strength, discernment and learning. **Ask:** What would you like help understanding today?
 
-[Tulsidas and Hanuman Ji: a relationship of devotion](03-goswami-tulsidas.md) connects this humility with Tulsidas's devotional journey.
+[Tulsidas and Hanuman Ji: a relationship of devotion](03-tulsidas-and-hanuman-ji.md) connects this humility with Tulsidas's devotional journey.
 
 ### Chaupais 1–10 · Meeting Hanuman Ji
 
@@ -55,7 +55,7 @@ Follow each link in order. Introduce his qualities and relationships, then notic
 
 ### Chaupais 11–20 · Stories, service and grace
 
-Continue through the deeds and relationships recalled in the prayer. Use [Meet Hanuman Ji](01-who-is-hanumanji.md) for the childhood and Sugriv background.
+Continue through the deeds and relationships recalled in the prayer. Use [Meet Hanuman Ji](01-meet-hanuman-ji.md) for the childhood and Sugriv background.
 
 | Verse | Focus | Prompt for the pause |
 |---|---|---|
@@ -130,7 +130,7 @@ For a story or scriptural claim, open the cited passage and ask:
 - **Where is it?** Check the Kanda, sarga and verse where applicable, or the relevant passage in another text.
 - **What does it say?** Read the surrounding context and compare it with the explanation.
 
-[Hanuman Ji in the Ramayana: the story and its tellings](02-ramayana-poets-and-tellings.md) introduces the texts and their divisions. If a citation cannot be located, record it as **unverified**. Keep a list of questions for follow-up so the group can complete the prayer's sequence.
+[Hanuman Ji in the Ramayana: the story and its tellings](02-hanuman-ji-in-the-ramayana.md) introduces the texts and their divisions. If a citation cannot be located, record it as **unverified**. Keep a list of questions for follow-up so the group can complete the prayer's sequence.
 
 ## Reflection and Connection
 
@@ -156,7 +156,7 @@ During a group pause or after the session, try a question in your own words. Con
 
 **A small step:** choose one act of service inspired by the walkthrough. If you meet again, share what you learned from trying it.
 
-[Part 6 — Learning from Hanuman Ji in everyday life](06-living-the-chalisa.md) is in development. For now, return to the [complete Chalisa](https://hanumanji.ai/chalisa/full-chalisa/?lang=en) and carry your chosen act of service into the week.
+[Part 6 — Learning from Hanuman Ji in everyday life](06-learning-from-hanuman-ji.md) is in development. For now, return to the [complete Chalisa](https://hanumanji.ai/chalisa/full-chalisa/?lang=en) and carry your chosen act of service into the week.
 
 ## Sources and Further Reading
 
@@ -167,7 +167,7 @@ During a group pause or after the session, try a question in your own words. Con
 - [Complete Chalisa on Hanumanji.ai](https://hanumanji.ai/chalisa/full-chalisa/?lang=en) brings the prayer together for continuous reading.
 - [Ask Hanuman Ji — spiritual guidance](https://hanumanji.ai/guidance/?lang=en) offers AI conversations for questions and advice inspired by Hanuman Ji's teachings; check the sources attached to its answers.
 - [Part 4 — Understanding the Hanuman Chalisa](04-understanding-the-hanuman-chalisa.md) explains the verse-page sections and reading route.
-- [Part 1 — Meet Hanuman Ji](01-who-is-hanumanji.md) supplies background to his origins, learning and service.
+- [Part 1 — Meet Hanuman Ji](01-meet-hanuman-ji.md) supplies background to his origins, learning and service.
 - The focus labels and discussion prompts are this guide's facilitation suggestions. They accompany the linked explanations and are not translations of the verses or features claimed to exist on the website.
 - Invite different interpretations, allow attendees to pass, and distinguish the verse's devotional meaning from contemporary applications. A verse need not recall a specific story; some express praise or prayer.
 - When discussing verses about suffering and protection, allow different experiences without asking attendees to disclose personal difficulties.
@@ -176,4 +176,4 @@ During a group pause or after the session, try a question in your own words. Con
 
 ---
 
-[Start here](../README.md) · [Previous chapter](04-understanding-the-hanuman-chalisa.md) · [Learning from Hanuman Ji in everyday life — in development](06-living-the-chalisa.md)
+[Start here](../README.md) · [Previous chapter](04-understanding-the-hanuman-chalisa.md) · [Learning from Hanuman Ji in everyday life — in development](06-learning-from-hanuman-ji.md)

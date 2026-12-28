@@ -1,6 +1,6 @@
 # Appendix — The world of Hanuman Ji: yugas and chronology
 
-*Appendix — optional background: explore this chapter whenever questions about time and chronology interest you. For the main reading path, begin with [Meet Hanuman Ji](01-who-is-hanumanji.md).*
+*Appendix — optional background: explore this chapter whenever questions about time and chronology interest you. For the main reading path, begin with [Meet Hanuman Ji](01-meet-hanuman-ji.md).*
 
 ## How long ago did Shri Ram live?
 
@@ -134,7 +134,7 @@ Choose one question to think about or discuss:
 
 **A small step:** write down one timeline claim you have heard, the source offered for it and one question you still have. Practise leaving that question open while continuing to learn.
 
-Return to [Meet Hanuman Ji](01-who-is-hanumanji.md) to begin the main reading path, or revisit [the Ramayana tellings](02-ramayana-poets-and-tellings.md) for the texts behind these accounts.
+Return to [Meet Hanuman Ji](01-meet-hanuman-ji.md) to begin the main reading path, or revisit [the Ramayana tellings](02-hanuman-ji-in-the-ramayana.md) for the texts behind these accounts.
 
 ## Sources and Further Reading
 
@@ -199,4 +199,4 @@ Neither estimate establishes a calendar date for Shri Ram’s life.
 
 ---
 
-[Start here](../README.md) · [Return to the introduction](01-who-is-hanumanji.md)
+[Start here](../README.md) · [Return to the introduction](01-meet-hanuman-ji.md)

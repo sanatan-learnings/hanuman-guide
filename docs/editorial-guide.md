@@ -18,7 +18,7 @@ The recommended first-time reading sequence is **Meet Hanuman Ji → Hanuman Ji 
 
 Change source prose and navigation here first. The website imports a pinned source revision; a merge here alone does not update it. Coordinate a website PR that updates the pin, imports snapshots and aligns the Learn registry/menu/pagination. When chapter files are renamed, update the consumer registry’s `source` values and regenerate snapshots from the merged source revision. Keep the consumer’s existing chapter `number`, `route`, slug and export IDs; use `display_number` for the reading order. Remove obsolete generated snapshots during that reviewed import. Record this convention in AGENTS.md by linking to this section, keeping the fuller rationale here.
 
-Each chapter title and opening must make its connection with Hanuman Ji clear. Introduce the Ramayana through the sources of his story, Tulsidas through his devotion to Hanuman Ji and Shri Ram, and chronology through the setting of Hanuman Ji’s story. Use **Hanuman Ji** as the website banner heading; retain **Hanumanji.ai** as the domain and footer identity.
+Each chapter title and opening must make its connection with Hanuman Ji clear. Use natural, descriptive chapter titles and corresponding filenames; do not force “Hanuman Ji” to the start of every title or filename. Retain the established name “Hanuman Chalisa”. Introduce the Ramayana through the sources of his story, Tulsidas through his devotion to Hanuman Ji and Shri Ram, and chronology through the setting of Hanuman Ji’s story. Use **Hanuman Ji** as the website banner heading; retain **Hanumanji.ai** as the domain and footer identity.
 
 ## Chapter organization
 

@@ -100,7 +100,7 @@ Scholars at the Oriental Institute in Baroda compared manuscripts of Valmiki Ram
 
 ## Ramcharitmanas (रामचरितमानस)
 
-[Goswami Tulsidas](03-goswami-tulsidas.md) composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
+[Goswami Tulsidas](03-tulsidas-and-hanuman-ji.md) composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
 ### What inspired Tulsidas to write the Ramcharitmanas?
 
@@ -216,7 +216,7 @@ Choose one question to reflect on privately or discuss:
 
 </details>
 
-Continue to [Tulsidas and Hanuman Ji: a relationship of devotion](03-goswami-tulsidas.md) to explore his life, devotion to Shri Ram and Hanuman Ji, and the works associated with him.
+Continue to [Tulsidas and Hanuman Ji: a relationship of devotion](03-tulsidas-and-hanuman-ji.md) to explore his life, devotion to Shri Ram and Hanuman Ji, and the works associated with him.
 
 ## Sources and Further Reading
 
@@ -254,4 +254,4 @@ The traditional breakdown is *iti* (“thus”), *ha* (“indeed”) and *asa* (
 
 ---
 
-[Start here](../README.md) · [Previous chapter: Meet Hanuman Ji](01-who-is-hanumanji.md) · [Next chapter: Tulsidas and Hanuman Ji: a relationship of devotion](03-goswami-tulsidas.md)
+[Start here](../README.md) · [Previous chapter: Meet Hanuman Ji](01-meet-hanuman-ji.md) · [Next chapter: Tulsidas and Hanuman Ji: a relationship of devotion](03-tulsidas-and-hanuman-ji.md)

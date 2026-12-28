@@ -22,17 +22,17 @@ New to the subject? Start with Hanuman Ji, then explore the Ramayana and Tulsida
 
 ### Start here
 
-- [Part 1 — Meet Hanuman Ji](chapters/01-who-is-hanumanji.md)
-- [Part 2 — Hanuman Ji in the Ramayana: the story and its tellings](chapters/02-ramayana-poets-and-tellings.md)
-- [Part 3 — Tulsidas and Hanuman Ji: a relationship of devotion](chapters/03-goswami-tulsidas.md)
+- [Part 1 — Meet Hanuman Ji](chapters/01-meet-hanuman-ji.md)
+- [Part 2 — Hanuman Ji in the Ramayana: the story and its tellings](chapters/02-hanuman-ji-in-the-ramayana.md)
+- [Part 3 — Tulsidas and Hanuman Ji: a relationship of devotion](chapters/03-tulsidas-and-hanuman-ji.md)
 
 ### Hanuman Chalisa · Parts 4–6
 
 Explore the prayer’s language and structure, then join a guided walkthrough of both opening dohas, all forty chaupais in order and the closing doha, using Hanumanji.ai’s English verse explanations.
 
 - [Part 4 — Understanding the Hanuman Chalisa](chapters/04-understanding-the-hanuman-chalisa.md)
-- [Part 5 — A guided journey through the Hanuman Chalisa](chapters/05-interactive-exploration.md)
-- [Part 6 — Learning from Hanuman Ji in everyday life](chapters/06-living-the-chalisa.md) — **in development**, with planned reflection and service activities.
+- [Part 5 — A guided journey through the Hanuman Chalisa](chapters/05-guided-journey-through-the-hanuman-chalisa.md)
+- [Part 6 — Learning from Hanuman Ji in everyday life](chapters/06-learning-from-hanuman-ji.md) — **in development**, with planned reflection and service activities.
 
 ### Appendix
 
