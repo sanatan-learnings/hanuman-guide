@@ -117,21 +117,20 @@ The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Ch
 Valmiki Ramayana and Ramcharitmanas belong to a wider tradition. These works offer further ways to explore Shri Ram’s story and Hanuman Ji’s place in it:
 
 - **Adhyatma Ramayana — Sanskrit:** emphasizes Shri Ram’s divine nature, devotion and spiritual knowledge. Its opening includes Sita’s instruction to Hanuman Ji about Shri Ram’s true nature. See [Bala Kanda 1.29–32](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.pdf#page=5).
+
 - **Kamba Ramayanam, also called Ramavataram — Tamil, by Kamban:** a major Tamil poetic telling of Shri Ram’s story. See [the Humanities Institute’s introduction to Kamban and his epic](https://humanitiesinstitute.org/__static/40a982122b9cd56d4b111e8982cd524c/31-kampan%282%29.pdf).
+
 - **Krittivasi Ramayana — Bengali, by Krittibas Ojha:** an influential Bengali telling that brought the Sanskrit epic into Bengali verse. See [Banglapedia’s account of Krittibas and his Ramayana](https://en.banglapedia.org/index.php/Krittivas_Ojha).
+
 - **Adhyatma Ramayanam Kilippattu — Malayalam, by Ezhuthachan:** a devotional adaptation drawing on the Sanskrit Adhyatma Ramayana, using a parrot as narrator. It is a distinct Malayalam work, despite the similar title. See [the University of Calicut study of its Sanskrit source](https://scholar.uoc.ac.in/bitstream/handle/20.500.12818/1138/488_Gopikrishnan.pdf?isAllowed=y&sequence=1#page=131) and [Translation Today on its narrative form, printed p. 42](https://www.ntm.org.in/download/ttvol/Volume5/Translation%20Today%20Vol.5%2C%20No.1%20%26%202%2C%202008.pdf#page=51).
 
-<details>
-<summary>Explore more tellings</summary>
-
 - **Madhava Kandali’s Assamese Ramayana:** an important Assamese verse telling. See [the Sahitya Akademi account of Kandali’s work and its later continuation](https://sahitya-akademi.gov.in/publications/pdf/madhavadeva_english.pdf#page=14).
-- **Ramakien — Thai:** Thailand’s telling of the Ramayana draws on several traditions and has its own characterizations and episodes. See [Thailand Foundation’s introduction](https://thailandfoundation.or.th/ramakien-thailands-national-epic/).
 
-</details>
+- **Ramakien — Thai:** Thailand’s telling of the Ramayana draws on several traditions and has its own characterizations and episodes. See [Thailand Foundation’s introduction](https://thailandfoundation.or.th/ramakien-thailands-national-epic/).
 
 ### Modern adaptations
 
-[Ramayana: The Legend of Prince Rama (1993)](https://momofilms.com/films/ramayana) is an Indo-Japanese animated film that brings the epic to the screen. Like a stage performance or family retelling, a film selects and reshapes episodes for its audience.
+- **[Ramayana: The Legend of Prince Rama (1993)](https://momofilms.com/films/ramayana) — Indo-Japanese animation:** brings the epic to the screen. Like a stage performance or family retelling, a film selects and reshapes episodes for its audience.
 
 ## How do the two tellings differ?
 
