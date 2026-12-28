@@ -10,11 +10,11 @@ Knowing the source of a familiar episode helps you explore your tradition with c
 
 ## Two tellings at the heart of this guide
 
-Two names you will often encounter are **Valmiki Ramayana** and **Ramcharitmanas**. They are distinct works, composed in different languages and with different ways of telling Shri Ram’s story. Understanding who composed them, what each emphasizes and how their stories were passed on helps us recognize the sources behind the Chalisa’s references.
+Two names you will often encounter are **Valmiki Ramayana** and **Ramcharitmanas**. They are distinct works, composed in different languages and with different ways of telling Shri Ram’s story. Knowing who composed them and what each emphasizes helps us understand the accounts of Hanuman Ji’s life and service.
 
-![Two tellings of Shri Ram’s story: Valmiki Ramayana, attributed to Maharishi Valmiki, is in Sanskrit and explores Shri Ram’s life, dharma and Hanuman Ji’s service. Ramcharitmanas, by Goswami Tulsidas, retells the story in Awadhi with an emphasis on devotion and grace. The Hanuman Chalisa is a separate hymn traditionally attributed to Tulsidas.](../assets/images/ramayana-two-tellings.png)
+![Two of the many tellings of Shri Ram’s story: Valmiki Ramayana, attributed to Maharishi Valmiki, is in Sanskrit and explores Shri Ram’s life, dharma and Hanuman Ji’s service. Ramcharitmanas, by Goswami Tulsidas, retells the story in Awadhi with an emphasis on devotion and grace.](../assets/images/ramayana-two-tellings-v2.png)
 
-There are many other Ramayana tellings across languages and traditions. This guide focuses on these two because they help us understand the stories, characters and Ram bhakti behind the Hanuman Chalisa. Knowing which work an account comes from also helps explain why familiar episodes sometimes differ.
+These two works provide a starting point for exploring Hanuman Ji’s story, his devotion to Shri Ram and the differences between familiar episodes.
 
 Before we meet its poet, it helps to understand the place of the Valmiki Ramayana in Hindu tradition. Together with the **Mahabharata**, it forms the **two great Itihasas (इतिहास)**, or sacred epic histories. The Ramayana is attributed to **Maharishi Valmiki**; the Mahabharata to **Maharishi Vyasa**.
 
