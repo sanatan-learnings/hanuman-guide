@@ -12,7 +12,7 @@ Our names and family stories can shape how we understand ourselves. Hanuman Ji's
 
 Birthplace traditions include **Anjanadri near Hampi**, **Anjaneri near Nashik**, **Anjan Dham in Jharkhand** and **Tirumala**. No single historical location is universally established. ([Karnataka Tourism](https://karnatakatourism.org/en/attractions/anjanadri-hill/); [competing traditions](https://www.tribuneindia.com/news/nation/ttd-declares-anjanadri-in-tirumala-is-hanumans-birthplace-242216/))
 
-Hanuman Ji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth year has not been historically established; [The world of Hanuman Ji: yugas and chronology](01-yugas-and-chronology.md) explores the chronology.
+Hanuman Ji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth year has not been historically established; [The world of Hanuman Ji: yugas and chronology](appendix-yugas-and-chronology.md) explores the chronology.
 
 **Hanuman Jayanti is the festival celebrating Hanuman Ji's birth.** Devotees mark the day with prayers, recitation of the Hanuman Chalisa and visits to temples of Hanuman Ji; some also fast. It is commonly observed on **Chaitra Purnima**, the full moon of the Hindu month of Chaitra, roughly **March or April**, although regional traditions celebrate on other dates. ([Festival background](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html))
 
@@ -173,7 +173,7 @@ Reflect privately or discuss:
 
 **A small step:** remind someone of an ability they may be overlooking, using a concrete example of something they have done. Consider how that encouragement could help them act.
 
-[Hanuman Ji in the Ramayana: the story and its tellings](02-ramayana-poets-and-tellings.md) introduces the texts that tell of Shri Ram and Hanuman Ji. Continue there to understand the stories and their tellings.
+[Hanuman Ji in the Ramayana: the story and its tellings](02-hanuman-ji-in-the-ramayana.md) introduces the texts that tell of Shri Ram and Hanuman Ji. Continue there to understand the stories and their tellings.
 
 ## Sources and Further Reading
 
@@ -188,7 +188,7 @@ Reflect privately or discuss:
 - [Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html): divine boons, the sages' curse and education under Surya Dev.
 - [Uttara Kanda, sarga 108](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424883.html): Shri Ram's instruction that Hanuman Ji remain while his story is told.
 
-The Uttara Kanda references follow Hari Prasad Shastri's translation unless otherwise noted; wording and verse numbering vary across editions. The reminder condition in the curse is explicit in the [Sanskrit text published by JIR Foundation](https://srivaishnavan.com/36-sarga-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83/), sarga 36, verse 38 in that edition. Uttara Kanda is traditionally included in the epic, while its textual history is discussed separately in [Hanuman Ji in the Ramayana: the story and its tellings](02-ramayana-poets-and-tellings.md).
+The Uttara Kanda references follow Hari Prasad Shastri's translation unless otherwise noted; wording and verse numbering vary across editions. The reminder condition in the curse is explicit in the [Sanskrit text published by JIR Foundation](https://srivaishnavan.com/36-sarga-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83/), sarga 36, verse 38 in that edition. Uttara Kanda is traditionally included in the epic, while its textual history is discussed separately in [Hanuman Ji in the Ramayana: the story and its tellings](02-hanuman-ji-in-the-ramayana.md).
 
 **Ramcharitmanas**
 
@@ -238,4 +238,4 @@ Later, Shri Ram recognizes this learning through his command of language. ([Kish
 
 ---
 
-[Start here](../README.md) · [Next chapter: The Ramayana](02-ramayana-poets-and-tellings.md)
+[Start here](../README.md) · [Next chapter: The Ramayana](02-hanuman-ji-in-the-ramayana.md)

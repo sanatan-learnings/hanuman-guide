@@ -18,7 +18,7 @@ For him, the answer was **Ram bhakti — devotion to Shri Ram**. His story conne
 
 Goswami Tulsidas was a North Indian poet-saint active in the sixteenth and early seventeenth centuries, closely associated with Ayodhya and Varanasi. He wrote in Awadhi and Braj Bhasha, North Indian literary languages. His precise birth year and birthplace are disputed; much of his familiar life story comes from later devotional biographies.
 
-His best-known work, the **Ramcharitmanas**, retells Shri Ram's story in Awadhi, making it accessible to many listeners and readers who did not know Sanskrit. [Hanuman Ji in the Ramayana: the story and its tellings](02-ramayana-poets-and-tellings.md) explains its relationship with Valmiki Ramayana.
+His best-known work, the **Ramcharitmanas**, retells Shri Ram's story in Awadhi, making it accessible to many listeners and readers who did not know Sanskrit. [Hanuman Ji in the Ramayana: the story and its tellings](02-hanuman-ji-in-the-ramayana.md) explains its relationship with Valmiki Ramayana.
 
 His other major works include:
 
@@ -49,7 +49,7 @@ Each work has its own voice and setting. Ramcharitmanas tells a sustained narrat
 
 ### Ramcharitmanas and Sundar Kaand: telling Shri Ram's story
 
-In the [opening shloka 7 of Bala Kanda](https://www.ramcharit.in/नानापुराणनिगमागमसम्मतं/), Tulsidas says he unfolds Shri Ram's story for the joy of his own heart — **svantah sukhaya**. He acknowledges earlier sacred sources while giving the narrative expression in Awadhi. This statement of devotional purpose helps us approach his writing alongside the later stories told about his life. [Part 2](02-ramayana-poets-and-tellings.md#what-inspired-tulsidas-to-write-the-ramcharitmanas) explores that purpose and the relationship between Ramayana tellings.
+In the [opening shloka 7 of Bala Kanda](https://www.ramcharit.in/नानापुराणनिगमागमसम्मतं/), Tulsidas says he unfolds Shri Ram's story for the joy of his own heart — **svantah sukhaya**. He acknowledges earlier sacred sources while giving the narrative expression in Awadhi. This statement of devotional purpose helps us approach his writing alongside the later stories told about his life. [Part 2](02-hanuman-ji-in-the-ramayana.md#what-inspired-tulsidas-to-write-the-ramcharitmanas) explores that purpose and the relationship between Ramayana tellings.
 
 **Sundar Kaand is the fifth Kanda of Ramcharitmanas.** It follows Hanuman Ji across the ocean to Lanka, through his meeting with Sita Mata, his actions in Lanka and his return with news for Shri Ram. Its place within the larger narrative gives the ocean crossing its purpose: service to Shri Ram and reassurance for Sita Mata. The [website's Sundar Kaand collection](https://hanumanji.ai/sundar-kaand/?lang=en) presents this portion of Tulsidas's work.
 
@@ -129,7 +129,7 @@ Choose one question for private reflection or discussion:
 
 **A small step:** choose one of the works introduced here and read a short passage with its meaning. Notice whether it tells a story, offers praise or asks for help. Reflect on one practical act of learning, courage or service it brings to mind. If prayer is part of your practice, you may also use the passage in prayer.
 
-With this wider view of Tulsidas's devotional world, the guide's first text-specific path begins with [Part 4 — Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md). It introduces the prayer's structure and its verse explanations on Hanumanji.ai; the other collections linked above can also be explored in their own right.
+With this wider view of Tulsidas's devotional world, the guide's first text-specific path begins with [Part 4 — Understanding the Hanuman Chalisa](04-understanding-the-hanuman-chalisa.md). It introduces the prayer's structure and its verse explanations on Hanumanji.ai; the other collections linked above can also be explored in their own right.
 
 ## Sources and Further Reading
 
@@ -164,7 +164,7 @@ With this wider view of Tulsidas's devotional world, the guide's first text-spec
 <details>
 <summary>Background and attribution for the other works</summary>
 
-- **Ramcharitmanas and Sundar Kaand:** [Bala Kanda, opening shloka 7](https://www.ramcharit.in/नानापुराणनिगमागमसम्मतं/) supplies Tulsidas's own statement of purpose. [Rupert Snell, Rhyme and Reason in Awadhi, Hindi Urdu Flagship, University of Texas at Austin, p. 1](https://hindiurduflagship.org/assets/dl/kavyarth/tulsi.php) discusses that opening. [Hanuman Ji in the Ramayana: the story and its tellings](02-ramayana-poets-and-tellings.md) gives the seven-Kanda context; the source used by [Hanumanji.ai's Sundar Kaand collection](https://hanumanji.ai/sundar-kaand/?lang=en) is Ramcharitmanas.
+- **Ramcharitmanas and Sundar Kaand:** [Bala Kanda, opening shloka 7](https://www.ramcharit.in/नानापुराणनिगमागमसम्मतं/) supplies Tulsidas's own statement of purpose. [Rupert Snell, Rhyme and Reason in Awadhi, Hindi Urdu Flagship, University of Texas at Austin, p. 1](https://hindiurduflagship.org/assets/dl/kavyarth/tulsi.php) discusses that opening. [Hanuman Ji in the Ramayana: the story and its tellings](02-hanuman-ji-in-the-ramayana.md) gives the seven-Kanda context; the source used by [Hanumanji.ai's Sundar Kaand collection](https://hanumanji.ai/sundar-kaand/?lang=en) is Ramcharitmanas.
 - **Hanuman Bahuk:** [Stotra Nidhi's Devanagari text](https://stotranidhi.com/hi/hanuman-bahuk-tulasidas-krutam-in-hindi/), particularly stanzas 20 and 37, contains the arm-pain appeals and identifies the work with Tulsidas. These passages support discussion of suffering and prayer; they do not establish a modern medical diagnosis.
 - **Sankat Mochan Hanumanashtak:** [Sanskrit Documents' text](https://sanskritdocuments.org/doc_z_otherlang_hindi/sankatamochana.html), especially stanzas 3–5 and 8, supports the description of remembrance becoming a personal plea. Its closing attribution names Tulsidas. This is evidence of the transmitted attribution, not an independently dated record of composition.
 - **Bajrang Baan:** [Sanskrit Documents' text and editorial note](https://sanskritdocuments.org/doc_z_otherlang_hindi/bajarangabaaNHindi.html) preserve the attribution to Tulsidas and document variation in wording and sequence, including shorter and longer forms. The discussion here paraphrases its appeals; it does not establish a single original recension or a composition event.
@@ -174,4 +174,4 @@ With this wider view of Tulsidas's devotional world, the guide's first text-spec
 
 ---
 
-[Start here](../README.md) · [Previous chapter](02-ramayana-poets-and-tellings.md) · [Next chapter](05-understanding-the-hanuman-chalisa.md)
+[Start here](../README.md) · [Previous chapter](02-hanuman-ji-in-the-ramayana.md) · [Next chapter](04-understanding-the-hanuman-chalisa.md)

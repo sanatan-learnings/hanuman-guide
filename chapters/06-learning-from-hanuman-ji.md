@@ -16,4 +16,4 @@ Outline to develop: verse-by-verse worksheet; Sanskrit/Awadhi pronunciation and 
 
 ---
 
-[Start here](../README.md) · [Previous chapter](06-interactive-exploration.md)
+[Start here](../README.md) · [Previous chapter](05-guided-journey-through-the-hanuman-chalisa.md)
