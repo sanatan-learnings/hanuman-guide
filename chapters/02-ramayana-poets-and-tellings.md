@@ -45,6 +45,8 @@ Uttara Kanda (उत्तर काण्ड): subsequent events and teachings,
 
 </details>
 
+**Optional background — when is the story set?** See [The world of Hanuman Ji: yugas and chronology](01-yugas-and-chronology.md) for the traditional yuga setting and modern dating proposals, with their different assumptions and limits.
+
 ## Valmiki Ramayana (वाल्मीकि रामायण)
 
 The Valmiki Ramayana has a distinctive place in Hindu tradition. Together with the **Mahabharata**, it forms the **two great Itihasas (इतिहास)**, or sacred epic histories. The Ramayana is attributed to **Maharishi Valmiki**; the Mahabharata to **Maharishi Vyasa**.
