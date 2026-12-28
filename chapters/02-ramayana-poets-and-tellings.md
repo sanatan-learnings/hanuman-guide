@@ -92,12 +92,11 @@ In the epic’s account, Valmiki teaches the poem to Lava and Kusha, who learn i
 
 Many scholars understand oral composition and transmission as central to the Ramayana’s early development. When it was first written down remains uncertain, and scholars differ on how early writing played a role. Recitation continued alongside manuscript copying; the story is still shared through performance today. See [Robert Goldman’s explanation of the recitation tradition](https://orias.berkeley.edu/resources-teachers/monomyth-heros-journey-project/ramayana) and [Naina Dayal’s discussion of oral performance and the scholarly debate](https://www.sahapedia.org/the-premier-performances-of-the-r%C4%81m%C4%81ya%E1%B9%87a-of-v%C4%81lm%C4%ABki).
 
-<details id="ramayana-critical-edition">
-<summary>What is the Critical Edition?</summary>
+<a id="ramayana-critical-edition"></a>
+
+### What is the Critical Edition?
 
 Scholars at the Oriental Institute in Baroda compared manuscripts of Valmiki Ramayana to reconstruct an early form of the text and document variant readings. The seven-volume Critical Edition was published between 1960 and 1975. It is a scholarly reconstruction, rather than a surviving manuscript written by Valmiki himself. See [the translators’ explanation of the edition and its methods](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=7).
-
-</details>
 
 ## Ramcharitmanas (रामचरितमानस)
 
