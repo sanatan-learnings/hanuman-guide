@@ -47,7 +47,7 @@ Uttara Kanda (उत्तर काण्ड): subsequent events and teachings,
 
 </details>
 
-**Optional background — when is the story set?** See [The world of Hanuman Ji: yugas and chronology](01-yugas-and-chronology.md) for the traditional yuga setting and modern dating proposals, with their different assumptions and limits.
+**Optional background — when is the story set?** See [The world of Hanuman Ji: yugas and chronology](appendix-yugas-and-chronology.md) for the traditional yuga setting and modern dating proposals, with their different assumptions and limits.
 
 ## Valmiki Ramayana (वाल्मीकि रामायण)
 
@@ -100,7 +100,7 @@ Scholars at the Oriental Institute in Baroda compared manuscripts of Valmiki Ram
 
 ## Ramcharitmanas (रामचरितमानस)
 
-[Goswami Tulsidas](04-goswami-tulsidas.md) composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
+[Goswami Tulsidas](03-goswami-tulsidas.md) composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
 ### What inspired Tulsidas to write the Ramcharitmanas?
 
@@ -110,7 +110,7 @@ He also recalls hearing the story from his guru as a child and coming to underst
 
 Later devotional biographies add accounts of divine guidance and his turn toward Ram bhakti. Part 3 explores those life stories; here, his own statement helps us understand his purpose as a poet.
 
-The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the prayer’s structure.
+The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Understanding the Hanuman Chalisa](04-understanding-the-hanuman-chalisa.md) introduces the prayer’s structure.
 
 ## Other Ramayana tellings to explore
 
@@ -216,7 +216,7 @@ Choose one question to reflect on privately or discuss:
 
 </details>
 
-Continue to [Tulsidas and Hanuman Ji: a relationship of devotion](04-goswami-tulsidas.md) to explore his life, devotion to Shri Ram and Hanuman Ji, and the works associated with him.
+Continue to [Tulsidas and Hanuman Ji: a relationship of devotion](03-goswami-tulsidas.md) to explore his life, devotion to Shri Ram and Hanuman Ji, and the works associated with him.
 
 ## Sources and Further Reading
 
@@ -254,4 +254,4 @@ The traditional breakdown is *iti* (“thus”), *ha* (“indeed”) and *asa* (
 
 ---
 
-[Start here](../README.md) · [Previous chapter: Meet Hanuman Ji](03-who-is-hanumanji.md) · [Next chapter: Tulsidas and Hanuman Ji: a relationship of devotion](04-goswami-tulsidas.md)
+[Start here](../README.md) · [Previous chapter: Meet Hanuman Ji](01-who-is-hanumanji.md) · [Next chapter: Tulsidas and Hanuman Ji: a relationship of devotion](03-goswami-tulsidas.md)

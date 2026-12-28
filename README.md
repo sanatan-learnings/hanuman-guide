@@ -22,21 +22,21 @@ New to the subject? Start with Hanuman Ji, then explore the Ramayana and Tulsida
 
 ### Start here
 
-- [Part 1 — Meet Hanuman Ji](chapters/03-who-is-hanumanji.md)
+- [Part 1 — Meet Hanuman Ji](chapters/01-who-is-hanumanji.md)
 - [Part 2 — Hanuman Ji in the Ramayana: the story and its tellings](chapters/02-ramayana-poets-and-tellings.md)
-- [Part 3 — Tulsidas and Hanuman Ji: a relationship of devotion](chapters/04-goswami-tulsidas.md)
+- [Part 3 — Tulsidas and Hanuman Ji: a relationship of devotion](chapters/03-goswami-tulsidas.md)
 
 ### Hanuman Chalisa · Parts 4–6
 
 Explore the prayer’s language and structure, then join a guided walkthrough of both opening dohas, all forty chaupais in order and the closing doha, using Hanumanji.ai’s English verse explanations.
 
-- [Part 4 — Understanding the Hanuman Chalisa](chapters/05-understanding-the-hanuman-chalisa.md)
-- [Part 5 — A guided journey through the Hanuman Chalisa](chapters/06-interactive-exploration.md)
-- [Part 6 — Learning from Hanuman Ji in everyday life](chapters/07-living-the-chalisa.md) — **in development**, with planned reflection and service activities.
+- [Part 4 — Understanding the Hanuman Chalisa](chapters/04-understanding-the-hanuman-chalisa.md)
+- [Part 5 — A guided journey through the Hanuman Chalisa](chapters/05-interactive-exploration.md)
+- [Part 6 — Learning from Hanuman Ji in everyday life](chapters/06-living-the-chalisa.md) — **in development**, with planned reflection and service activities.
 
 ### Appendix
 
-- [The world of Hanuman Ji: yugas and chronology](chapters/01-yugas-and-chronology.md) — explore traditional timelines and modern proposals when you want more context.
+- [The world of Hanuman Ji: yugas and chronology](chapters/appendix-yugas-and-chronology.md) — explore traditional timelines and modern proposals when you want more context.
 
 Read the website’s [Learn hub](https://hanumanji.ai/learn/?lang=en) for the introduction and text paths, or open the [Hanuman Chalisa path](https://hanumanji.ai/learn/hanuman-chalisa/?lang=en).
 

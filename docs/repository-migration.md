@@ -5,6 +5,8 @@ This is a preparation record. The agreed repository name is
 `hanuman-guide` and the public title is **Hanuman Guide**. The owner will perform
 the GitHub rename after reviewing the prepared source and consumer changes.
 
+Chapter filenames were preserved for this repository identity migration. The subsequent reading-order refactor follows the [current filename convention](editorial-guide.md#reader-entry-and-naming), preserving website URLs and export IDs.
+
 ## Scope and current evidence
 
 The source baseline is `ee532271bf93b38ac8962942bbe99dbd31406c0c`.

@@ -12,7 +12,7 @@ Our names and family stories can shape how we understand ourselves. Hanuman Ji's
 
 Birthplace traditions include **Anjanadri near Hampi**, **Anjaneri near Nashik**, **Anjan Dham in Jharkhand** and **Tirumala**. No single historical location is universally established. ([Karnataka Tourism](https://karnatakatourism.org/en/attractions/anjanadri-hill/); [competing traditions](https://www.tribuneindia.com/news/nation/ttd-declares-anjanadri-in-tirumala-is-hanumans-birthplace-242216/))
 
-Hanuman Ji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth year has not been historically established; [The world of Hanuman Ji: yugas and chronology](01-yugas-and-chronology.md) explores the chronology.
+Hanuman Ji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth year has not been historically established; [The world of Hanuman Ji: yugas and chronology](appendix-yugas-and-chronology.md) explores the chronology.
 
 **Hanuman Jayanti is the festival celebrating Hanuman Ji's birth.** Devotees mark the day with prayers, recitation of the Hanuman Chalisa and visits to temples of Hanuman Ji; some also fast. It is commonly observed on **Chaitra Purnima**, the full moon of the Hindu month of Chaitra, roughly **March or April**, although regional traditions celebrate on other dates. ([Festival background](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html))
 

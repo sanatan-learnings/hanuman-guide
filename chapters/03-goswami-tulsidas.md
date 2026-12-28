@@ -129,7 +129,7 @@ Choose one question for private reflection or discussion:
 
 **A small step:** choose one of the works introduced here and read a short passage with its meaning. Notice whether it tells a story, offers praise or asks for help. Reflect on one practical act of learning, courage or service it brings to mind. If prayer is part of your practice, you may also use the passage in prayer.
 
-With this wider view of Tulsidas's devotional world, the guide's first text-specific path begins with [Part 4 — Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md). It introduces the prayer's structure and its verse explanations on Hanumanji.ai; the other collections linked above can also be explored in their own right.
+With this wider view of Tulsidas's devotional world, the guide's first text-specific path begins with [Part 4 — Understanding the Hanuman Chalisa](04-understanding-the-hanuman-chalisa.md). It introduces the prayer's structure and its verse explanations on Hanumanji.ai; the other collections linked above can also be explored in their own right.
 
 ## Sources and Further Reading
 
@@ -174,4 +174,4 @@ With this wider view of Tulsidas's devotional world, the guide's first text-spec
 
 ---
 
-[Start here](../README.md) · [Previous chapter](02-ramayana-poets-and-tellings.md) · [Next chapter](05-understanding-the-hanuman-chalisa.md)
+[Start here](../README.md) · [Previous chapter](02-ramayana-poets-and-tellings.md) · [Next chapter](04-understanding-the-hanuman-chalisa.md)
