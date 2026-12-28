@@ -10,6 +10,8 @@ Knowing the source of a familiar episode helps you explore your tradition with c
 
 ## Two tellings at the heart of this guide
 
+**Ramayana** means **“Rama’s journey.”** The name is used for many tellings of the story; specifying **Valmiki Ramayana** identifies the Sanskrit epic attributed to Maharishi Valmiki. ([Introduction to the complete English translation](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=2).)
+
 Two names you will often encounter are **Valmiki Ramayana** and **Ramcharitmanas**. They are distinct works, composed in different languages and with different ways of telling Shri Ram’s story. Knowing who composed them and what each emphasizes helps us understand the accounts of Hanuman Ji’s life and service.
 
 ![Two of the many tellings of Shri Ram’s story: Valmiki Ramayana, attributed to Maharishi Valmiki, is in Sanskrit and explores Shri Ram’s life, dharma and Hanuman Ji’s service. Ramcharitmanas, by Goswami Tulsidas, retells the story in Awadhi with an emphasis on devotion and grace.](../assets/images/ramayana-two-tellings-v2.png)
@@ -104,6 +106,16 @@ Later devotional biographies add accounts of divine guidance and his turn toward
 
 The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the prayer’s structure.
 
+## One episode, two tellings: Shri Ram’s ring
+
+In both works, Hanuman Ji brings Shri Ram’s ring to Sita. The sequence of their meeting differs:
+
+| Valmiki Ramayana | Ramcharitmanas |
+| --- | --- |
+| Hanuman Ji and Sita have already spoken when he shows her the ring to strengthen her confidence in him as Shri Ram’s messenger. See Sundara Kanda, [sarga 35](https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga35/sundararoman35.htm) and [36.1–4](https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga36/sundararoman36.htm). | Hanuman Ji drops the ring, and Sita picks it up and recognizes it. He then begins speaking about Shri Ram. See Sundara Kanda, [soratha 12 and the following chaupais](https://maanasa.org/ramcharitmanas/sundar-kand/sita-hanuman). |
+
+The shared event is familiar, but each telling unfolds the encounter differently. Checking the passage helps us recognize which account we have heard.
+
 ## Reflection and Connection
 
 After exploring these tellings, consider how stories of Hanuman Ji shape your understanding of courage, devotion and service.
@@ -129,15 +141,6 @@ Choose one question to reflect on privately or discuss:
 Continue to [Tulsidas and Hanuman Ji: a relationship of devotion](04-goswami-tulsidas.md) to explore his life, devotion to Shri Ram and Hanuman Ji, and the works associated with him.
 
 ## Sources and Further Reading
-
-<details>
-<summary>Poetic forms and optional verse-count note</summary>
-
-Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,388 chaupais, 1,172 dohas, 87 sorathas, 208 chhands and 47 shlokas. This edition- and counting-dependent breakdown is retained as an unverified reference note, rather than a universal exact total.
-
-Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. [Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the Chalisa’s poetic forms and structure.
-
-</details>
 
 <details>
 <summary>Sources for the seven-Kanda structure</summary>
