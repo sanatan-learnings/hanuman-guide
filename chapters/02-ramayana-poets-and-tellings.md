@@ -16,17 +16,44 @@ Two names you will often encounter are **Valmiki Ramayana** and **Ramcharitmanas
 
 These two works provide a starting point for exploring Hanuman Ji’s story, his devotion to Shri Ram and the differences between familiar episodes.
 
-Before we meet its poet, it helps to understand the place of the Valmiki Ramayana in Hindu tradition. Together with the **Mahabharata**, it forms the **two great Itihasas (इतिहास)**, or sacred epic histories. The Ramayana is attributed to **Maharishi Valmiki**; the Mahabharata to **Maharishi Vyasa**.
+## How does the story unfold? The seven Kandas
 
-**Itihasa** is commonly explained as *iti ha asa*: **“Thus indeed it happened,”** or **“That’s how it happened.”** The name expresses the tradition’s understanding of these works as accounts of the past that also explore dharma—right conduct and responsibility—through people’s choices and their consequences.
+Both Valmiki Ramayana and Ramcharitmanas traditionally have **seven Kandas**, or major sections. They share a broad narrative structure, but their episodes and emphasis differ. This overview gives us a map of Shri Ram’s story and Hanuman Ji’s place within it.
 
-With that context, we begin with Valmiki and the epic’s own account of how Shri Ram’s story came to be told.
+![Seven Kandas: Bala covers Shri Ram’s birth, childhood and marriage; Ayodhya his exile, Dasharatha’s death and Bharat’s devotion; Aranya forest life and Sita’s abduction; Kishkindha meeting Hanuman Ji and Sugriv and the search for Sita; Sundara Hanuman Ji’s journey to Lanka, meeting Sita and returning with news; Yuddha or Lanka the battle with Ravan and Sita’s rescue; Uttara later events and teachings, with differences between the tellings.](../assets/images/ramayana-seven-kandas-rows-v3.png)
+
+The sixth Kanda is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** brings Hanuman Ji’s courage, discernment and service to Shri Ram into focus.
+
+**A note on Uttara Kanda:** Both works traditionally have seven Kandas. In Valmiki Ramayana, Uttara Kanda is included in the received text and the critical edition, but its place in the earliest composition is debated; most textual scholars regard it as later than the central five Kandas. Ramcharitmanas has its own established Uttara Kanda, with substantially different content.
+
+<details>
+<summary>Read the seven-Kanda summaries as text</summary>
+
+Bala Kanda (बाल काण्ड): Shri Ram’s birth, childhood and marriage.
+
+Ayodhya Kanda (अयोध्या काण्ड): exile, Dasharatha’s death and Bharat’s devotion.
+
+Aranya Kanda (अरण्य काण्ड): forest life and Sita’s abduction.
+
+Kishkindha Kanda (किष्किन्धा काण्ड): meeting Hanuman Ji and Sugriv, and the search for Sita.
+
+Sundara Kanda (सुन्दर काण्ड): Hanuman Ji’s journey to Lanka, meeting Sita and returning with news.
+
+Yuddha Kanda / Lanka Kanda (युद्ध / लंका काण्ड): battle with Ravan and Sita’s rescue.
+
+Uttara Kanda (उत्तर काण्ड): subsequent events and teachings, with differences between the two works.
+
+</details>
 
 ## Valmiki Ramayana (वाल्मीकि रामायण)
 
+The Valmiki Ramayana has a distinctive place in Hindu tradition. Together with the **Mahabharata**, it forms the **two great Itihasas (इतिहास)**, or sacred epic histories. The Ramayana is attributed to **Maharishi Valmiki**; the Mahabharata to **Maharishi Vyasa**.
+
+**Itihasa** is commonly explained as *iti ha asa*: **“Thus indeed it happened,”** or **“That’s how it happened.”** The name expresses the tradition’s understanding of these works as accounts of the past that also explore dharma—right conduct and responsibility—through people’s choices and their consequences.
+
 **Maharishi Valmiki was a revered rishi (sage) and poet, traditionally recognized as the composer of the Sanskrit Ramayana and honoured as the Adi Kavi, or “first poet.”** [About Maharishi Valmiki](https://www.incredibleindia.gov.in/en/festivals-and-events/valmiki-jayanti).
 
-His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It has seven **Kandas (major sections)** and traditionally 24,000 shlokas (verses). In Valmiki Ramayana, each Kanda is divided into **sargas (chapters)**. Its narrative explores Shri Ram’s life, dharma and Hanuman Ji’s service.
+His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It traditionally contains 24,000 shlokas (verses). In Valmiki Ramayana, each Kanda is divided into **sargas (chapters)**. Its narrative explores Shri Ram’s life, dharma and Hanuman Ji’s service.
 
 ### How the Ramayana came to be told
 
@@ -65,8 +92,6 @@ Many scholars understand oral composition and transmission as central to the Ram
 
 [Goswami Tulsidas](04-goswami-tulsidas.md) composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
-The **Hanuman Chalisa** is also traditionally attributed to Tulsidas.
-
 ### What inspired Tulsidas to write the Ramcharitmanas?
 
 **His devotion to Shri Ram is the starting point.** In the opening Sanskrit verses, Tulsidas describes his purpose as **svantah sukhaya (स्वान्तःसुखाय)**—for the joy of his own heart. Retelling Shri Ram’s story is itself an expression of love and devotion. ([Bala Kanda, opening shloka 7](https://www.ramcharit.in/%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A4%BE%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%A8%E0%A4%BF%E0%A4%97%E0%A4%AE%E0%A4%BE%E0%A4%97%E0%A4%AE%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A4%A4%E0%A4%82/).)
@@ -77,48 +102,17 @@ Later devotional biographies add accounts of divine guidance and his turn toward
 
 The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the prayer’s structure.
 
-## How does the story unfold? The seven Kandas
-
-Both Valmiki Ramayana and Ramcharitmanas follow a **seven-Kanda structure**, giving us a map of Shri Ram’s story. Their episodes and emphasis differ, particularly in Uttara Kanda.
-
-![Seven Kandas: Bala covers Shri Ram’s birth, childhood and marriage; Ayodhya his exile, Dasharatha’s death and Bharat’s devotion; Aranya forest life and Sita’s abduction; Kishkindha meeting Hanuman Ji and Sugriv and the search for Sita; Sundara Hanuman Ji’s journey to Lanka, meeting Sita and returning with news; Yuddha or Lanka the battle with Ravan and Sita’s rescue; Uttara later events and teachings, with differences between the tellings.](../assets/images/ramayana-seven-kandas-rows-v2.png)
-
-The sixth Kanda is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** is especially useful for exploring the Chalisa: Hanuman Ji’s courage, discernment and service to Shri Ram come into focus.
-
-**A note on Uttara Kanda:** Both works traditionally have seven Kandas. In Valmiki Ramayana, Uttara Kanda is included in the received text and the critical edition, but its place in the earliest composition is debated; most textual scholars regard it as later than the central five Kandas. Ramcharitmanas has its own established Uttara Kanda, with substantially different content.
-
-<details>
-<summary>Read the seven-Kanda summaries as text</summary>
-
-Bala Kanda (बाल काण्ड): Shri Ram’s birth, childhood and marriage.
-
-Ayodhya Kanda (अयोध्या काण्ड): exile, Dasharatha’s death and Bharat’s devotion.
-
-Aranya Kanda (अरण्य काण्ड): forest life and Sita’s abduction.
-
-Kishkindha Kanda (किष्किन्धा काण्ड): meeting Hanuman Ji and Sugriv, and the search for Sita.
-
-Sundara Kanda (सुन्दर काण्ड): Hanuman Ji’s journey to Lanka, meeting Sita and returning with news.
-
-Yuddha Kanda / Lanka Kanda (युद्ध / लंका काण्ड): battle with Ravan and Sita’s rescue.
-
-Uttara Kanda (उत्तर काण्ड): subsequent events and teachings, with differences between the two works.
-
-Sundara Kanda is particularly important for understanding the Chalisa: it illustrates courage, discernment, humility and service to Shri Ram.
-
-</details>
-
 ## Reflection and Connection
 
-The Chalisa brings together stories, praise and devotion. Understanding the tellings behind it can make familiar words more meaningful—and help you explore a tradition in your own voice.
+After exploring these tellings, consider how stories of Hanuman Ji shape your understanding of courage, devotion and service.
 
 Choose one question to reflect on privately or discuss:
 
-1. **Stories that shape me:** Which story has influenced how you understand courage, duty or love? What about it has stayed with you?
+1. **Hanuman Ji in the story:** Which episode from Hanuman Ji’s story has stayed with you? What does it show you about courage or devotion?
 2. **Compassion becoming action:** Valmiki’s compassion finds expression in poetry. When has someone else’s suffering moved you to create, speak up or help?
 3. **Passing the story on:** What would you want someone younger than you to understand about Hanuman Ji—and how would you share it?
 
-**A small step:** choose a familiar Ramayana episode and identify which text or devotional tradition tells it. Share one detail you learned about its source.
+**A small step:** choose a familiar episode involving Hanuman Ji and identify which Ramayana telling or devotional tradition it comes from. Share one detail you learned about its source.
 
 <details>
 <summary>More questions to explore</summary>
@@ -130,7 +124,7 @@ Choose one question to reflect on privately or discuss:
 
 </details>
 
-Continue to [Tulsidas and Hanuman Ji: a relationship of devotion](04-goswami-tulsidas.md) to meet the poet whose devotion gave expression to the Hanuman Chalisa.
+Continue to [Tulsidas and Hanuman Ji: a relationship of devotion](04-goswami-tulsidas.md) to explore his life, devotion to Shri Ram and Hanuman Ji, and the works associated with him.
 
 ## Sources and Further Reading
 
@@ -174,7 +168,6 @@ The introduction to [Tirumala Tirupati Devasthanams’ Mahabharata, Adi Parva, v
 The traditional breakdown is *iti* (“thus”), *ha* (“indeed”) and *asa* (“it was”).
 
 </details>
-
 
 ---
 
