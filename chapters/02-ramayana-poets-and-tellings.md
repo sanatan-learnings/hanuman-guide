@@ -6,7 +6,7 @@ Perhaps you first encountered Hanuman Ji in a family story, a television adaptat
 
 ## How does this connect with me?
 
-A story you hear at home may differ from one you see on screen or read in a text. Knowing its source helps you understand those differences and explore your tradition with curiosity. It also deepens the stories behind the Chalisa’s words and Hanuman Ji’s devotion to Shri Ram.
+Knowing the source of a familiar episode helps you explore your tradition with curiosity. You can better understand what each telling emphasizes about Hanuman Ji’s courage, choices and devotion to Shri Ram.
 
 ## Two tellings at the heart of this guide
 
@@ -55,11 +55,11 @@ Brahma asks Valmiki to compose Shri Ram’s story and blesses him with knowledge
 
 **This is the divine insight being described here as Divya Drishti—“divine vision.”** In the sacred account, Brahma’s blessing enables Valmiki to perceive and narrate more than he could have learned through ordinary observation. The phrase is an explanatory description of this ability, rather than a direct quotation from these verses. ([Bala Kanda 1.2.31–35](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm) and [1.3.2–7](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm).)
 
-This passage explains the epic’s sacred account of Valmiki’s knowledge. Historical study approaches the text’s composition and transmission through a different set of questions.
-
 ### Passing the story on
 
-Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They share it through song, and Shri Ram invites them to sing before him and his assembly ([Bala Kanda, sarga 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm)). Their performance shows how the narrative is shared through listening and recitation.
+In the epic’s account, Valmiki teaches the poem to Lava and Kusha, who learn it for musical recitation. They perform before audiences, including Shri Ram and his assembly ([Bala Kanda, sarga 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm)).
+
+Many scholars understand oral composition and transmission as central to the Ramayana’s early development. When it was first written down remains uncertain, and scholars differ on how early writing played a role. Recitation continued alongside manuscript copying; the story is still shared through performance today. See [Robert Goldman’s explanation of the recitation tradition](https://orias.berkeley.edu/resources-teachers/monomyth-heros-journey-project/ramayana) and [Naina Dayal’s discussion of oral performance and the scholarly debate](https://www.sahapedia.org/the-premier-performances-of-the-r%C4%81m%C4%81ya%E1%B9%87a-of-v%C4%81lm%C4%ABki).
 
 ## Ramcharitmanas (रामचरितमानस)
 
