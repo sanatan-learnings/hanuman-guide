@@ -132,7 +132,7 @@ Valmiki Ramayana and Ramcharitmanas belong to a wider tradition. These works off
 
 - **[Ramayana: The Legend of Prince Rama (1993)](https://momofilms.com/films/ramayana) — Indo-Japanese animation:** brings the epic to the screen. Like a stage performance or family retelling, a film selects and reshapes episodes for its audience.
 
-## How do the two tellings differ?
+## How do the two main tellings differ?
 
 Valmiki’s epic gives extensive attention to Shri Ram’s duties, relationships and difficult choices. Tulsidas foregrounds Ram bhakti—devotion to Shri Ram—and divine grace. Both works explore dharma and devotion and portray Shri Ram’s divinity; the contrast is one of emphasis. See [Goldman and Goldman’s discussion of Shri Ram’s character](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=19) and [Lutgendorf’s account of the devotional retelling](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html).
 
