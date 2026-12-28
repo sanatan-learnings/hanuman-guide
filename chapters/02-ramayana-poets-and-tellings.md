@@ -118,6 +118,10 @@ Valmiki’s epic gives extensive attention to Shri Ram’s duties, relationships
 
 Begin with the storytellers, then follow the broad story sequence. Later recollections appear beside the episode they concern; Sita’s fire episode begins before the abduction.
 
+> **Does a different telling mean someone got the story wrong?**
+>
+> First ask which text or tradition an account follows. A familiar detail may come from another devotional work or a performance tradition. Naming the source helps us appreciate each telling without unintentionally combining its details.
+
 ### Storytellers and framing
 
 | What to notice | Valmiki Ramayana | Ramcharitmanas |
@@ -141,6 +145,12 @@ Begin with the storytellers, then follow the broad story sequence. Later recolle
 | **Lakshman Rekha** | No protective line is described when Lakshmana leaves Sita and Ravan approaches.<br>Sources: Aranya Kanda, [sarga 45](https://www.valmikiramayan.net/utf8/aranya/sarga45/aranyaroman45.htm) and [46](https://www.valmikiramayan.net/utf8/aranya/sarga46/aranyaroman46.htm). | Its drawing is not narrated in [the departure scene after Aranya Kanda, doha 27](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=20). Mandodari later explicitly mentions the line drawn by Shri Ram’s younger brother that Ravan could not cross.<br>Sources: [Lanka Kanda, the chaupai after doha 35b](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas6_i.pdf#page=17). |
 | **Shabari’s offering and teachings** | Shabari offers gathered forest produce, and Shri Ram asks about her spiritual discipline and service to her teachers. No prior tasting or biting of the fruit is described.<br>Sources: [Aranya Kanda 74.7–17](https://www.valmikiramayan.net/utf8/aranya/sarga74/aranyasans74.htm). | She offers roots and fruits, which Shri Ram eats with love; no prior tasting by Shabari is described here either. Shri Ram also teaches her **Navadha Bhakti**, the nine forms of devotion.<br>Sources: [Aranya Kanda 34–36 and the intervening chaupais](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=24). |
 
+### Meeting Shri Ram
+
+| What to notice | Valmiki Ramayana | Ramcharitmanas |
+| --- | --- | --- |
+| **How does Hanuman Ji first meet Shri Ram?** | Hanuman Ji approaches in an ascetic’s guise as Sugriv’s emissary. Shri Ram praises his scriptural learning, grammar and measured speech.<br>Sources: [Kishkindha Kanda, sarga 3](https://www.valmikiramayan.net/utf8/kish/sarga3/kishkindhasans3.htm). | Hanuman Ji approaches in a Brahmin’s form. On recognizing Shri Ram, he falls at his feet in devotion; Shri Ram lifts and embraces him.<br>Sources: [Kishkindha Kanda, the opening chaupais through doha 3](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas4_i.pdf#page=2). |
+
 ### Hanuman Ji in Lanka
 
 | What to notice | Valmiki Ramayana | Ramcharitmanas |
@@ -154,7 +164,7 @@ Begin with the storytellers, then follow the broad story sequence. Later recolle
 | --- | --- | --- |
 | **What does Uttara Kanda cover?** | It continues with Sita’s exile, Lava and Kusha, Sita’s return to the earth and Shri Ram’s final departure.<br>Sources: [the translators’ Uttara Kanda overview](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=18). | It describes Shri Ram’s reign and develops extended teachings on devotion, including Kakbhushundi’s dialogue with Garuda. It does not narrate Sita’s return to the earth or Shri Ram’s final departure.<br>Sources: [Lutgendorf’s discussion of the epilogue, pp. 27–29 and accompanying notes](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html). |
 
-Passage numbers follow the linked editions. Reading a familiar episode in both works helps us recognize each telling’s choices and avoid blending their details into a single account.
+Passage numbers follow the linked editions.
 
 ## Reflection and Connection
 
