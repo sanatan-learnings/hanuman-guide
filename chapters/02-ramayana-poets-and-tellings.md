@@ -63,9 +63,9 @@ Many scholars understand oral composition and transmission as central to the Ram
 
 ## Ramcharitmanas (रामचरितमानस)
 
-Goswami Tulsidas composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
+[Goswami Tulsidas](04-goswami-tulsidas.md) composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
-For the fuller story of his life, Ratnavali’s influence, Hanuman Ji’s guidance and the background of the devotional works associated with him, see [Part 3 — Tulsidas and Hanuman Ji: a relationship of devotion](04-goswami-tulsidas.md). The **Hanuman Chalisa** is also traditionally attributed to him.
+The **Hanuman Chalisa** is also traditionally attributed to Tulsidas.
 
 ### What inspired Tulsidas to write the Ramcharitmanas?
 
