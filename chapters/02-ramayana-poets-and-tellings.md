@@ -1,8 +1,8 @@
 # Part 2 — Hanuman Ji in the Ramayana: the story and its tellings
 
-## Why do we sometimes hear different versions of Shri Ram’s story?
+## Why do we hear different versions of Hanuman Ji’s story?
 
-Perhaps you first met Hanuman Ji through a story told at home, a screen adaptation or the Hanuman Chalisa. Then you encountered a different telling of the same episode. Where do these accounts of his life and service to Shri Ram come from? This chapter introduces the Ramayana tellings that help us understand his story.
+Perhaps you first encountered Hanuman Ji in a family story, a television adaptation, or the Hanuman Chalisa. Later, you heard the same episode told differently. Many of these accounts draw on the Ramayana’s rich tradition of retelling Shri Ram’s story, in which Hanuman Ji plays a central role. This chapter introduces those tellings and how they shape our understanding of Hanuman Ji.
 
 ## How does this connect with me?
 
