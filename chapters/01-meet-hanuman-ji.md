@@ -1,8 +1,10 @@
 # Part 1 — Meet Hanuman Ji
 
-## Where does Hanuman Ji's story begin?
+## Who is Hanuman Ji and why is he revered?
 
-Before the ocean crossing and the mountain he carries, there is a birth story, a family and a child who reaches for the Sun. We begin there to understand the names we encounter in the Hanuman Chalisa.
+Hanuman Ji is a Hindu deity revered for his courage, wisdom and devotion. In the *Ramayana*, an ancient Hindu epic, he serves Shri Ram, who is revered as an incarnation of Vishnu. One of Hanuman Ji's best-known deeds is crossing the ocean to Lanka in search of Sita, Shri Ram's wife.
+
+Hanuman Ji shows what devotion looks like in action. He uses his strength and intelligence to help others and serves Shri Ram with humility. Many devotees pray to Hanuman Ji for courage and protection and recite the *Hanuman Chalisa*, a hymn in his praise. This chapter follows his story from childhood to his first meeting with Shri Ram.
 
 ## How does this connect with me?
 
@@ -10,7 +12,7 @@ Our names and family stories can shape how we understand ourselves. Hanuman Ji's
 
 ## Where and when was he born?
 
-Birthplace traditions include **Anjanadri near Hampi**, **Anjaneri near Nashik**, **Anjan Dham in Jharkhand** and **Tirumala**. No single historical location is universally established. ([Karnataka Tourism](https://karnatakatourism.org/en/attractions/anjanadri-hill/); [competing traditions](https://www.tribuneindia.com/news/nation/ttd-declares-anjanadri-in-tirumala-is-hanumans-birthplace-242216/))
+Different traditions place Hanuman Ji's birth at sacred sites across present-day India. These include **Anjanadri near Hampi in Karnataka**, **Anjaneri near Nashik in Maharashtra**, **Anjan Dham near Gumla in Jharkhand** and **Tirumala in Andhra Pradesh**. His exact birthplace remains a matter of tradition.
 
 Hanuman Ji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth year has not been historically established; [The world of Hanuman Ji: yugas and chronology](appendix-yugas-and-chronology.md) explores the chronology.
 
@@ -226,11 +228,13 @@ Later, Shri Ram recognizes this learning through his command of language. ([Kish
 </details>
 
 <details>
-<summary>Names, festivals, birthplace traditions and another birth retelling</summary>
+<summary>Devotion, names, festivals and birthplace traditions</summary>
 
+- [Oxford Research Encyclopedia of Religion: Hanuman](https://academic.oup.com/reference/62357/reference-article-abstract/554518489) and [Durham University: The Story of Hanuman](https://www.durham.ac.uk/things-to-do/media/things-to-do/learn/online-resources/secondary-school-resources/The-Story-of-Hanuman.pdf#page=1) introduce Hanuman Ji's role in the Ramayana and the devotion he inspires.
 - [Sanskrit dictionary: Hanumat](https://kosha.app/word/sa/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A5%8D?q=%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A4%BE&scope=kosha): the name's association with a prominent or large jaw.
 - [Drik Panchang: Hanuman Jayanti](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html): festival background and regional observances. The celebration's lunar date does not establish a historical birth year.
 - [Karnataka Tourism: Anjanadri Hill](https://karnatakatourism.org/en/attractions/anjanadri-hill/): the Hampi-area birthplace tradition.
+- [Nashik District: Anjaneri](https://nashik.gov.in/en/tourism/), [Jharkhand Tourism: Anjani Dham](https://tourism.jharkhand.gov.in/how-to-reach/122/5) and [Tirumala Tirupati Devasthanams: Anjanadri](https://news.tirumala.org/ttd-declares-anjanadri-as-birth-place-of-anjaneya-with-evidences/) document other regional birthplace traditions.
 - [The Tribune: TTD's Tirumala birthplace announcement and other claims](https://www.tribuneindia.com/news/nation/ttd-declares-anjanadri-in-tirumala-is-hanumans-birthplace-242216/): documents the existence of competing traditions.
 - [Durham University: The Story of Hanuman, PDF page 3](https://www.dur.ac.uk/things-to-do/media/things-to-do/learn/online-resources/secondary-school-resources/The-Story-of-Hanuman.pdf#page=3): an example of a modern educational retelling connecting Anjana's worship and Hanuman Ji's birth with the sacred payasa, or blessed pudding, associated with Dasharatha's sacrifice. This variant is separate from the Kishkindha Kanda account; it is included here as a retelling, rather than as a primary scriptural citation.
 
