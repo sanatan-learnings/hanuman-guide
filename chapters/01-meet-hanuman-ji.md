@@ -20,7 +20,7 @@ In Hindu tradition, Shri Ram and Hanuman Ji's story takes place in the **Treta Y
 
 Before Shri Ram was born, a powerful king named **Ravan** ruled the island kingdom of Lanka. He used his power to harm people and challenge the gods. The gods asked **Brahma**, the creator deity in Hindu tradition, for help. Brahma had granted Ravan a boon, a promise that gods and other powerful beings could never kill him. Ravan left humans out of his request because he thought they were too weak to harm him.
 
-That meant a human could defeat Ravan. Vishnu chose to be born as Shri Ram, the son of King Dasharatha, who ruled Ayodhya, a city in northern India. As Shri Ram, Vishnu could put an end to Ravan's cruelty. ([Valmiki Ramayana, Book 1, chapter 15](https://www.valmikiramayan.net/utf8/baala/sarga15/balaroman15.htm))
+That meant a human could defeat Ravan. The gods turned to **Vishnu**, the Hindu deity who protects and sustains the world. To stop Ravan, Vishnu agreed to be born as Shri Ram, the son of King Dasharatha, who ruled Ayodhya, a city in northern India. ([Valmiki Ramayana, Book 1, chapter 15](https://www.valmikiramayan.net/utf8/baala/sarga15/balaroman15.htm))
 
 Brahma asked the gods to have children who would one day help Shri Ram. Among those children were the **vanaras**, monkey-like beings in the epic. One was Hanuman Ji, whose divine father was **Vayu Dev**, the god of the wind. Hanuman Ji was especially strong, swift and clever, and he would use those gifts in Shri Ram's service. ([Valmiki Ramayana, Book 1, chapter 17](https://www.valmikiramayan.net/utf8/baala/sarga17/balaroman17.htm))
 
