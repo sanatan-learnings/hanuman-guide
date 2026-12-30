@@ -2,42 +2,40 @@
 
 ## Why do we hear different versions of Hanuman Ji’s story?
 
-Perhaps you first encountered Hanuman Ji in a family story, a television adaptation, or the Hanuman Chalisa. Later, you heard the same episode told differently. Many of these accounts draw on the Ramayana’s rich tradition of retelling Shri Ram’s story, in which Hanuman Ji plays a central role. This chapter introduces those tellings and how they shape our understanding of Hanuman Ji.
+The *Ramayana* (roughly *rah-MAH-yuh-nuh*) is an ancient epic from India and a sacred story in Hindu tradition. It follows **Shri Ram**, a prince of Ayodhya, a city in northern India. To honour a promise his father made, Shri Ram goes into exile. His wife **Sita** and younger brother **Lakshman** join him in the forest. **Ravan**, the ruler of the island kingdom of Lanka in the epic, takes Sita captive.
 
-## How does this connect with me?
+While searching for her, the brothers meet Hanuman Ji, one of the monkey-like beings the epic calls **vanaras**. Hanuman Ji becomes Shri Ram’s ally and messenger. He crosses the ocean to find Sita and brings news of her back to Shri Ram. With the help of his allies, Shri Ram defeats Ravan, and he and Sita return to Ayodhya. [Ramayana overview, UC Berkeley](https://orias.berkeley.edu/resources-teachers/monomyth-heros-journey-project/ramayana)
 
-Knowing the source of a familiar episode helps you explore your tradition with curiosity. You can better understand what each telling emphasizes about Hanuman Ji’s courage, choices and devotion to Shri Ram.
+This story has been told in many languages and shared through books, performances and family stories. One telling might show Hanuman Ji winning someone’s trust through careful speech, while another gives more space to his devotion. This chapter follows the shape of the story and then compares a few scenes so you can see what each telling brings out. For his childhood and the events that lead to his first meeting with Shri Ram, begin with [Meet Hanuman Ji](01-meet-hanuman-ji.md).
 
 ## Two tellings at the heart of this guide
 
-**Ramayana** means **“Rama’s journey.”** The name is used for many tellings of the story; specifying **Valmiki Ramayana** identifies the Sanskrit epic attributed to Maharishi Valmiki. ([Introduction to the complete English translation](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=2).)
+**Ramayana** means **“Rama’s journey.”** Rama is another way you may see Shri Ram’s name written. The title is used for many tellings of his story. [Introduction to the complete English translation](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=2)
 
-Two names you will often encounter are **Valmiki Ramayana** and **Ramcharitmanas**. They are distinct works, composed in different languages and with different ways of telling Shri Ram’s story. Knowing who composed them and what each emphasizes helps us understand the accounts of Hanuman Ji’s life and service.
+This guide focuses on two works. The **Valmiki Ramayana**, traditionally attributed to the sage and poet Valmiki (roughly *vaal-MEE-kee*), is in **Sanskrit**, a classical language of India. Centuries later, the poet Tulsidas retold the story in the **Ramcharitmanas** (roughly *raam-chuh-rit-MAA-nuhs*), a devotional poem written mainly in **Awadhi**, a language spoken in northern India.
 
 ![Two of the many tellings of Shri Ram’s story: Valmiki Ramayana, attributed to Maharishi Valmiki, is in Sanskrit and explores Shri Ram’s life, dharma and Hanuman Ji’s service. Ramcharitmanas, by Goswami Tulsidas, retells the story in Awadhi with an emphasis on devotion and grace.](../assets/images/ramayana-two-tellings-v2.png)
 
-These two works provide a starting point for exploring Hanuman Ji’s story, his devotion to Shri Ram and the differences between familiar episodes.
-
 ## How does the story unfold? The seven Kandas
 
-Both Valmiki Ramayana and Ramcharitmanas traditionally have **seven Kandas**, or major sections. They share a broad narrative structure, but their episodes and emphasis differ. This overview gives us a map of Shri Ram’s story and Hanuman Ji’s place within it.
+Both works traditionally have **seven Kandas**, or books, that follow the same broad journey from Shri Ram’s birth through his exile, the search for Sita and the events that follow. Hanuman Ji meets Shri Ram in the fourth book, and his journey to Lanka is the focus of the fifth.
 
 ![Seven Kandas: Bala covers Shri Ram’s birth, childhood and marriage; Ayodhya his exile, Dasharatha’s death and Bharat’s devotion; Aranya forest life and Sita’s abduction; Kishkindha meeting Hanuman Ji and Sugriv and the search for Sita; Sundara Hanuman Ji’s journey to Lanka, meeting Sita and returning with news; Yuddha or Lanka the battle with Ravan and Sita’s rescue; Uttara later events and teachings, with differences between the tellings.](../assets/images/ramayana-seven-kandas-rows-v3.png)
 
-The sixth Kanda is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** brings Hanuman Ji’s courage, discernment and service to Shri Ram into focus.
+The fifth book is **Sundara Kanda**, also written **Sundar Kaand**. The sixth covers the war with Ravan. It is called **Yuddha Kanda** (the book of war) in the Valmiki Ramayana and **Lanka Kanda** (the book of Lanka) in the Ramcharitmanas.
 
-**A note on Uttara Kanda:** Both works traditionally have seven Kandas. In Valmiki Ramayana, Uttara Kanda is included in the received text and the [Critical Edition](#ramayana-critical-edition), but its place in the earliest composition is debated; most textual scholars regard it as later than the central five Kandas. Ramcharitmanas has its own established Uttara Kanda, with substantially different content.
+The final book is **Uttara Kanda**. The two works give this book different stories and teachings. In the Valmiki Ramayana it is part of the traditional seven-book text and the [Critical Edition](#ramayana-critical-edition). Most scholars consider it later than the five central books of the epic.
 
 <details>
 <summary>Read the seven-Kanda summaries as text</summary>
 
 Bala Kanda (बाल काण्ड): Shri Ram’s birth, childhood and marriage.
 
-Ayodhya Kanda (अयोध्या काण्ड): exile, Dasharatha’s death and Bharat’s devotion.
+Ayodhya Kanda (अयोध्या काण्ड) follows Shri Ram’s exile, the death of his father King Dasharatha, and the devotion of his younger brother Bharat, who governs Ayodhya in his absence.
 
-Aranya Kanda (अरण्य काण्ड): forest life and Sita’s abduction.
+Aranya Kanda (अरण्य काण्ड) follows life in the forest and Ravan’s abduction of Sita.
 
-Kishkindha Kanda (किष्किन्धा काण्ड): meeting Hanuman Ji and Sugriv, and the search for Sita.
+Kishkindha Kanda (किष्किन्धा काण्ड) tells how Shri Ram meets Hanuman Ji and Sugriv, the leader he serves, and gains allies in the search for Sita.
 
 Sundara Kanda (सुन्दर काण्ड): Hanuman Ji’s journey to Lanka, meeting Sita and returning with news.
 
@@ -47,31 +45,31 @@ Uttara Kanda (उत्तर काण्ड): subsequent events and teachings,
 
 </details>
 
-**Optional background — when is the story set?** See [The world of Hanuman Ji: yugas and chronology](appendix-yugas-and-chronology.md) for the traditional yuga setting and modern dating proposals, with their different assumptions and limits.
+**When is the story set?** Hindu tradition places it in the **Treta Yuga**, one of four ages in the Hindu cycle of time. [The world of Hanuman Ji: yugas and chronology](appendix-yugas-and-chronology.md) explains that tradition and explores modern attempts to date the story.
 
 ## Valmiki Ramayana (वाल्मीकि रामायण)
 
-The Valmiki Ramayana has a distinctive place in Hindu tradition. Together with the **Mahabharata**, it forms the **two great Itihasas (इतिहास)**, or sacred epic histories. The Ramayana is attributed to **Maharishi Valmiki**; the Mahabharata to **Maharishi Vyasa**.
+Hindu tradition groups the Ramayana and the **Mahabharata**, an epic about a struggle between two branches of a royal family, as the **two great Itihasas (इतिहास)**, or sacred epic histories. Tradition attributes the Ramayana to **Maharishi Valmiki** and the Mahabharata to **Maharishi Vyasa**. *Maharishi* is a title meaning “great sage.”
 
-**Itihasa** is commonly explained as *iti ha asa*: **“Thus indeed it happened,”** or **“That’s how it happened.”** The name expresses the tradition’s understanding of these works as accounts of the past that also explore dharma—right conduct and responsibility—through people’s choices and their consequences.
+**Itihasa** is commonly explained as *iti ha asa*, “Thus indeed it happened.” The name expresses the tradition’s understanding of these works as accounts of the past. Their stories explore **dharma**, right conduct and responsibility, through the choices people make and what follows from them.
 
 **Maharishi Valmiki was a revered rishi (sage) and poet, traditionally recognized as the composer of the Sanskrit Ramayana and honoured as the Adi Kavi, or “first poet.”** [About Maharishi Valmiki](https://www.incredibleindia.gov.in/en/festivals-and-events/valmiki-jayanti).
 
-His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It traditionally contains 24,000 shlokas (verses). In Valmiki Ramayana, each Kanda is divided into **sargas (chapters)**. Its narrative explores Shri Ram’s life, dharma and Hanuman Ji’s service.
+Valmiki’s Ramayana is traditionally called the **Adi Kavya**, or “first poem.” It is said to contain 24,000 **shlokas** (verses). Each of its books is divided into **sargas** (chapters). A reference like 1.2.13 points to Book 1, chapter 2, verse 13.
 
 ### How the Ramayana came to be told
 
-The opening sargas of Bala Kanda describe a journey from a question, to poetic inspiration and divine insight, to a story shared through song.
+The first book, **Bala Kanda**, describes how Valmiki came to compose the epic and how his pupils shared it through song.
 
 ![The epic’s sacred origin account in six steps: Valmiki asks who embodies virtue, courage and truth; Narada recounts Shri Ram’s life; compassion for a grieving bird finds expression in verse; Brahma blesses Valmiki with knowledge beyond what he witnessed; through meditation and yogic insight Valmiki perceives and narrates the story; Lava and Kusha learn the epic and sing it before Shri Ram.](../assets/images/ramayana-origin-and-transmission-v2.png)
 
 ### A question to Narada: who embodies these qualities?
 
-The epic’s own account begins with a question: Valmiki asks Narada whether there is a person who embodies virtue, courage, truthfulness and the other qualities of an ideal human being. Narada answers by recounting Shri Ram’s life in brief (Bala Kanda, sarga 1).
+Valmiki asks **Narada**, a travelling sage in Hindu stories, whether anyone embodies courage, truthfulness and the other qualities of an ideal person. Narada answers by telling him about Shri Ram’s life. [Bala Kanda, chapter 1](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga1/balaroman1.htm)
 
 ### From grief to poetry
 
-At the Tamasa river, Valmiki sees a hunter kill one of a pair of krauncha birds. Hearing the surviving bird’s cries, he feels deep compassion and speaks words that fall naturally into a poetic rhythm.
+Beside a river called the Tamasa, Valmiki sees a hunter kill one of a pair of birds the epic calls *krauncha*. He hears the surviving bird cry out. Moved by its grief, he speaks words that fall into a poetic rhythm.
 
 The account plays on two similar-sounding Sanskrit words with different meanings:
 
@@ -82,13 +80,13 @@ The account plays on two similar-sounding Sanskrit words with different meanings
 
 ### Brahma’s blessing and Divya Drishti
 
-Brahma asks Valmiki to compose Shri Ram’s story and blesses him with knowledge of events he had not personally witnessed, including those that occurred in private. Valmiki then enters meditation and perceives the events clearly through yogic insight.
+Brahma, the Hindu deity associated with creation, asks Valmiki to compose Shri Ram’s story. He grants Valmiki the ability to know what happened, including events he had never seen. In meditation, Valmiki sees these events clearly.
 
-**This is the divine insight being described here as Divya Drishti—“divine vision.”** In the sacred account, Brahma’s blessing enables Valmiki to perceive and narrate more than he could have learned through ordinary observation. The phrase is an explanatory description of this ability, rather than a direct quotation from these verses. ([Bala Kanda 1.2.31–35](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm) and [1.3.2–7](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm).)
+The term **Divya Drishti**, or “divine vision,” describes what Brahma’s blessing allows Valmiki to do in this account. [Bala Kanda 1.2.31–35](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm) and [1.3.2–7](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm)
 
 ### Passing the story on
 
-In the epic’s account, Valmiki teaches the poem to Lava and Kusha, who learn it for musical recitation. They perform before audiences, including Shri Ram and his assembly ([Bala Kanda, sarga 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm)).
+Valmiki teaches the poem to **Lava and Kusha**, his young pupils and the sons of Shri Ram and Sita. They learn to sing it and perform it before an audience that includes Shri Ram. [Bala Kanda, chapter 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm) and [Uttara Kanda, chapter 94](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424869.html)
 
 Many scholars understand oral composition and transmission as central to the Ramayana’s early development. When it was first written down remains uncertain, and scholars differ on how early writing played a role. Recitation continued alongside manuscript copying; the story is still shared through performance today. See [Robert Goldman’s explanation of the recitation tradition](https://orias.berkeley.edu/resources-teachers/monomyth-heros-journey-project/ramayana) and [Naina Dayal’s discussion of oral performance and the scholarly debate](https://www.sahapedia.org/the-premier-performances-of-the-r%C4%81m%C4%81ya%E1%B9%87a-of-v%C4%81lm%C4%ABki).
 
@@ -96,17 +94,17 @@ Many scholars understand oral composition and transmission as central to the Ram
 
 ### What is the Critical Edition?
 
-Scholars at the Oriental Institute in Baroda compared manuscripts of Valmiki Ramayana to reconstruct an early form of the text and document variant readings. The seven-volume Critical Edition was published between 1960 and 1975. It is a scholarly reconstruction, rather than a surviving manuscript written by Valmiki himself. See [the translators’ explanation of the edition and its methods](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=7).
+Handwritten copies of the Valmiki Ramayana differ in wording and sometimes in which passages they include. Scholars at the Oriental Institute in Baroda (now Vadodara, in western India) compared these copies to reconstruct an early form of the text. They recorded differences so readers can see where the copies disagree. The result is the seven-volume **Critical Edition**, published between 1960 and 1975. [The translators’ explanation of the edition and its methods](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=7)
 
 ## Ramcharitmanas (रामचरितमानस)
 
-[Goswami Tulsidas](03-tulsidas-and-hanuman-ji.md) composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
+[Goswami Tulsidas](03-tulsidas-and-hanuman-ji.md), a poet and devotee of Shri Ram, composed the Ramcharitmanas in the 1500s. He retold the story in Awadhi, a language familiar to many people in northern India. His telling emphasizes **bhakti** (devotion), Shri Ram’s divinity and the ways people receive his grace.
 
 ### What inspired Tulsidas to write the Ramcharitmanas?
 
 **His devotion to Shri Ram is the starting point.** In the opening Sanskrit verses, Tulsidas describes his purpose as **svantah sukhaya (स्वान्तःसुखाय)**—for the joy of his own heart. Retelling Shri Ram’s story is itself an expression of love and devotion. ([Bala Kanda, opening shloka 7](https://www.ramcharit.in/%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A4%BE%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%A8%E0%A4%BF%E0%A4%97%E0%A4%AE%E0%A4%BE%E0%A4%97%E0%A4%AE%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A4%A4%E0%A4%82/).)
 
-He also recalls hearing the story from his guru as a child and coming to understand it through repeated listening. His composition draws on the Ramayana and other sacred sources, giving the story a fresh expression in Awadhi. Writing in a spoken language allowed people beyond Sanskrit-learning circles to hear, sing and reflect on it.
+He recalls hearing the story from his **guru**, or spiritual teacher, as a child and coming to understand it through repeated listening. He drew on the Ramayana and other sacred sources. Writing in Awadhi let people who spoke it hear, sing and reflect on these stories.
 
 Later devotional biographies add accounts of divine guidance and his turn toward Ram bhakti. Part 3 explores those life stories; here, his own statement helps us understand his purpose as a poet.
 
@@ -134,9 +132,7 @@ Valmiki Ramayana and Ramcharitmanas belong to a wider tradition. These works off
 
 ## How do the two main tellings differ?
 
-Valmiki’s epic gives extensive attention to Shri Ram’s duties, relationships and difficult choices. Tulsidas foregrounds Ram bhakti—devotion to Shri Ram—and divine grace. Both works explore dharma and devotion and portray Shri Ram’s divinity; the contrast is one of emphasis. See [Goldman and Goldman’s discussion of Shri Ram’s character](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=19) and [Lutgendorf’s account of the devotional retelling](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html).
-
-Begin with the storytellers, then follow the broad story sequence. Later recollections appear beside the episode they concern; Sita’s fire episode begins before the abduction.
+Both works portray Shri Ram as divine and explore duty and devotion. Valmiki gives particular attention to Shri Ram’s relationships and difficult choices. Tulsidas gives particular attention to what it means to love Shri Ram and receive his grace. [Goldman and Goldman on Shri Ram’s character](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=19) and [Lutgendorf on the devotional retelling](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html)
 
 > **Does a different telling mean someone got the story wrong?**
 >
@@ -144,38 +140,48 @@ Begin with the storytellers, then follow the broad story sequence. Later recolle
 
 ### Storytellers and framing
 
+Both works tell the story through people who share it with others. A **narrative frame** is the scene or conversation that gives someone a reason to begin telling the story.
+
 | What to notice | Valmiki Ramayana | Ramcharitmanas |
 | --- | --- | --- |
-| **Who tells the story?** | Its opening presents Valmiki teaching the poem to Lava and Kusha, who perform it before audiences, including Shri Ram.<br>Sources: [Bala Kanda, sarga 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm). | The story unfolds through interwoven conversations, including Shiva with Parvati and the crow-sage Kakbhushundi with Garuda.<br>Sources: [Lutgendorf’s explanation of the four narrative frames, pp. 23–27](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html). |
-| **Sati testing Shri Ram** | Sati’s test is not used as a narrative frame.<br>Sources: [the opening account in Bala Kanda, sargas 1–4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga1/balaroman1.htm). | Sati doubts Shri Ram’s divinity and takes Sita’s form to test him. He recognizes her. This episode belongs to the larger Shiva–Parvati framing narrative.<br>Sources: [Bala Kanda 51–55](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas1_i.pdf#page=24). |
+| **Who tells the story?** | Its opening presents Valmiki teaching the poem to Lava and Kusha, who perform it before audiences, including Shri Ram.<br>Sources: [Bala Kanda, sarga 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm). | The story unfolds through conversations. The deity Shiva tells it to his wife, the goddess Parvati. Another conversation is between Kakbhushundi, a sage in the form of a crow, and Garuda, a divine eagle.<br>Sources: [Lutgendorf’s explanation of the four narrative frames, pp. 23–27](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html). |
+| **Why does Sati test Shri Ram?** | The opening frames the poem through Valmiki’s conversation with Narada and the recitation by Lava and Kusha.<br>Sources: [the opening account in Bala Kanda, sargas 1–4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga1/balaroman1.htm). | Sati, Shiva’s wife before she is reborn as Parvati, sees Shri Ram grieving for Sita and wonders how he can be divine. She takes Sita’s form to test him, and he recognizes her.<br>Sources: [Bala Kanda 51–55](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas1_i.pdf#page=24). |
 
 ### Before the exile
+
+As a young prince, Shri Ram travels with the sage Vishwamitra. On the way to Mithila, where Sita’s father King Janaka rules, they encounter Ahalya, who lives under a curse from her husband, the sage Gautama. In Mithila, Janaka has set a test involving Shiva’s bow for anyone who wants to marry Sita.
 
 | What to notice | Valmiki Ramayana | Ramcharitmanas |
 | --- | --- | --- |
 | **How is Ahalya released from her curse?** | She lives unseen in Gautama’s hermitage, practising austerities. Her curse ends when Shri Ram arrives, and she welcomes him.<br>Sources: [Bala Kanda 48.29–32](https://www.valmikiramayan.net/baala/sarga48/balasans48.htm) and [49.12–18](https://valmikiramayan.net/utf8/baala/sarga49/bala_49_prose.htm). | She has a stone body because of the curse and is restored through the touch of Shri Ram’s feet.<br>Sources: [Bala Kanda, doha 210 and the verses through doha 211](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas1_i.pdf#page=82). |
 | **How does the bow ceremony unfold?** | Janaka recounts the earlier kings’ failed attempts. Shri Ram is then shown Shiva’s bow, which he lifts, strings and breaks, fulfilling Janaka’s marriage condition.<br>Sources: [Bala Kanda 66](https://www.valmikiramayan.net/utf8/baala/sarga66/balasans66.htm) and [67](https://www.valmikiramayan.net/utf8/baala/sarga67/balasans67.htm). | Shri Ram and Sita first see one another in a garden. The later bow assembly stages the kings’ failed attempts, Janaka’s distress and Shri Ram’s success.<br>Sources: Bala Kanda, [the garden episode, 227–236](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas1_i.pdf#page=88), and [the bow ceremony, 250–260](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas1_i.pdf#page=96). |
-| **When does Parashuram confront Shri Ram?** | **Weddings → return toward Ayodhya → Parashuram’s arrival.**<br>Sources: [Bala Kanda 74](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga74/balaroman74.htm) and [75](https://www.valmikiramayan.net/utf8/baala/sarga75/balasans75.htm). | **Bow breaks → Parashuram’s arrival → weddings.** At Mithila, Lakshmana and Parashuram have a heated exchange.<br>Sources: [Bala Kanda 268–281](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas1_i.pdf#page=101). |
+| **When does the warrior-sage Parashuram confront Shri Ram?** | Parashuram challenges Shri Ram after the weddings, as the party travels back toward Ayodhya.<br>Sources: [Bala Kanda 74](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga74/balaroman74.htm) and [75](https://www.valmikiramayan.net/utf8/baala/sarga75/balasans75.htm). | Parashuram arrives in Mithila just after Shri Ram breaks the bow and before the weddings. He and Lakshman have a heated exchange.<br>Sources: [Bala Kanda 268–281](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas1_i.pdf#page=101). |
 
 ### During the forest journey
 
+During the exile, Ravan takes Sita to Lanka. While searching for her, Shri Ram and Lakshman meet Shabari, a devotee who welcomes them with food she gathers in the forest.
+
 | What to notice | Valmiki Ramayana | Ramcharitmanas |
 | --- | --- | --- |
-| **How is Sita’s fire episode understood?** | Ravan abducts Sita herself. After the war, Agni brings her from the fire and attests to her purity.<br>Sources: [Aranya Kanda, sarga 49](https://www.valmikiramayan.net/utf8/aranya/sarga49/aranyasans49.htm) and [Yuddha Kanda 118.1–10](https://www.valmikiramayan.net/utf8/yuddha/sarga118/yuddhasans118.htm). | Before the abduction, Sita enters the fire’s protection and leaves her shadow form, which Ravan abducts. After the war, Agni restores Sita to Shri Ram.<br>Sources: [Aranya Kanda, the chaupais after doha 23](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=18) and [Lanka Kanda 108–109](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas6_i.pdf#page=51). |
-| **Lakshman Rekha** | No protective line is described when Lakshmana leaves Sita and Ravan approaches.<br>Sources: Aranya Kanda, [sarga 45](https://www.valmikiramayan.net/utf8/aranya/sarga45/aranyaroman45.htm) and [46](https://www.valmikiramayan.net/utf8/aranya/sarga46/aranyaroman46.htm). | Its drawing is not narrated in [the departure scene after Aranya Kanda, doha 27](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=20). Mandodari later explicitly mentions the line drawn by Shri Ram’s younger brother that Ravan could not cross.<br>Sources: [Lanka Kanda, the chaupai after doha 35b](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas6_i.pdf#page=17). |
+| **How is Sita’s fire episode understood?** | Ravan abducts Sita herself. After the war, she enters a fire. Agni, the god of fire, brings her out and affirms her purity.<br>Sources: [Aranya Kanda, sarga 49](https://www.valmikiramayan.net/utf8/aranya/sarga49/aranyasans49.htm) and [Yuddha Kanda 118.1–10](https://www.valmikiramayan.net/utf8/yuddha/sarga118/yuddhasans118.htm). | Before the abduction, Sita takes refuge in the fire under Agni’s protection. She leaves a likeness of herself, called her shadow form, and Ravan abducts it. After the war, Agni returns Sita to Shri Ram.<br>Sources: [Aranya Kanda, the chaupais after doha 23](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=18) and [Lanka Kanda 108–109](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas6_i.pdf#page=51). |
+| **Lakshman Rekha (Lakshman’s protective line)** | No protective line is described when Lakshman leaves Sita and Ravan approaches.<br>Sources: Aranya Kanda, [sarga 45](https://www.valmikiramayan.net/utf8/aranya/sarga45/aranyaroman45.htm) and [46](https://www.valmikiramayan.net/utf8/aranya/sarga46/aranyaroman46.htm). | The [scene where Lakshman leaves Sita](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=20) does not show him drawing a line. Later, Ravan’s wife Mandodari reminds him of the line Lakshman drew and that Ravan could not cross.<br>Sources: [Lanka Kanda, the chaupai after doha 35b](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas6_i.pdf#page=17). |
 | **Shabari’s offering and teachings** | Shabari offers gathered forest produce, and Shri Ram asks about her spiritual discipline and service to her teachers.<br>Sources: [Aranya Kanda 74.7–17](https://www.valmikiramayan.net/utf8/aranya/sarga74/aranyasans74.htm). | She offers roots and fruits, which Shri Ram eats with love. Shri Ram also teaches her **Navadha Bhakti**, the nine forms of devotion.<br>Sources: [Aranya Kanda 34–36 and the intervening chaupais](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas3_i.pdf#page=24). |
 
 **Shabari’s berries:** Neither Valmiki Ramayana nor Ramcharitmanas explicitly describes her tasting or biting each fruit before offering it. Both describe an offering; the familiar tasting detail belongs to the wider retelling tradition.
 
 ### Meeting Shri Ram
 
+Near the vanara kingdom of Kishkindha, its exiled prince Sugriv sends Hanuman Ji to find out why two strangers are approaching. They turn out to be Shri Ram and Lakshman. [How Hanuman Ji came to serve Sugriv](01-meet-hanuman-ji.md#how-did-hanuman-ji-become-connected-with-sugriv)
+
 | What to notice | Valmiki Ramayana | Ramcharitmanas |
 | --- | --- | --- |
-| **How does Hanuman Ji first meet Shri Ram?** | Hanuman Ji approaches in an ascetic’s guise as Sugriv’s emissary. Shri Ram praises his scriptural learning, grammar and measured speech.<br>Sources: [Kishkindha Kanda, sarga 3](https://www.valmikiramayan.net/utf8/kish/sarga3/kishkindhasans3.htm). | Hanuman Ji approaches in a Brahmin’s form. On recognizing Shri Ram, he falls at his feet in devotion; Shri Ram lifts and embraces him.<br>Sources: [Kishkindha Kanda, the opening chaupais through doha 3](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas4_i.pdf#page=2). |
+| **How does Hanuman Ji first meet Shri Ram?** | Hanuman Ji approaches as Sugriv’s messenger, disguised as an ascetic, a person devoted to spiritual discipline. Shri Ram praises his knowledge of sacred texts and his careful speech.<br>Sources: [Kishkindha Kanda, sarga 3](https://www.valmikiramayan.net/utf8/kish/sarga3/kishkindhasans3.htm). | Hanuman Ji approaches in the form of a Brahmin, a member of a community traditionally associated with religious learning and priesthood. When Hanuman Ji recognizes Shri Ram, he falls at his feet in devotion. Shri Ram lifts and embraces him.<br>Sources: [Kishkindha Kanda, the opening chaupais through doha 3](https://sanskritdocuments.org/doc_z_otherlang_hindi/manas4_i.pdf#page=2). |
 
 Both accounts portray Hanuman Ji’s intelligence and devotion; each brings different qualities into focus.
 
 ### Hanuman Ji in Lanka
+
+Hanuman Ji finds Sita in **Ashok Vatika**, a garden in Lanka where Ravan holds her. He carries Shri Ram’s ring so she can recognize him as Shri Ram’s messenger. [Read Sundar Kaand](https://hanumanji.ai/sundar-kaand/?lang=en)
 
 | What to notice | Valmiki Ramayana | Ramcharitmanas |
 | --- | --- | --- |
