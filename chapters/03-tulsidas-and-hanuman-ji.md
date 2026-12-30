@@ -5,39 +5,35 @@
 
 ## How does Hanuman Ji guide and support devotees?
 
-Hanuman Ji's service to Shri Ram also shapes how devotees approach him: as a guide toward Shri Ram, a protector and someone they can call upon in distress. Tulsidas's relationship with him offers one way to explore these roles.
+In the *Ramayana*, Hanuman Ji crosses the ocean to find Sita, Shri Ram's wife, and brings her word that help is coming. Many devotees turn to Hanuman Ji for that same courage and care. They pray to him for protection in difficult times and for help drawing closer to Shri Ram.
 
-This chapter follows Hanuman Ji's presence in traditional accounts of Tulsidas's life and in the writings associated with him. The life stories express how devotees remember that relationship; the texts let us hear the praise and appeals directly.
+**Tulsidas** (roughly *tul-see-DAAS*, with *tul* rhyming with *pull*) was a Hindu poet from northern India who devoted his life to Shri Ram. He retold Shri Ram's story in the *Ramcharitmanas*. The *Hanuman Chalisa*, a hymn in praise of Hanuman Ji, is traditionally associated with him.
 
-## How does this connect with me?
-
-Hanuman Ji brings strength, learning and devotion together in service. Seeing how devotees turn to him invites us to consider what guidance, trust and asking for help mean in our own lives.
-
-As you read, notice what each account reveals about Hanuman Ji: whom he serves, how he helps and why his presence matters to the devotee.
+Stories told about Tulsidas remember Hanuman Ji as someone who guides and helps him. The prayers associated with Tulsidas give voice to that trust. Together, they show what it can mean for a devotee to ask for help or to seek a closer relationship with Shri Ram.
 
 <a id="1-who-was-goswami-tulsidas"></a>
 
 ## 1. Why explore this relationship through Tulsidas?
 
-Goswami Tulsidas was a North Indian poet-saint active in the sixteenth and early seventeenth centuries, associated with Ayodhya and Varanasi. He wrote in Awadhi and Braj Bhasha. His works include Ramcharitmanas, Vinaya Patrika, Kavitavali, Gitavali and Dohavali. His precise birth year and birthplace remain disputed; much of his familiar life story comes from later devotional biographies.
+You may see the poet called **Goswami Tulsidas**. *Goswami* is a title of respect. Tulsidas was active in the 1500s and early 1600s. Two cities in what is now Uttar Pradesh, in northern India, are closely associated with his life. **Ayodhya** is Shri Ram's home in the epic. **Varanasi**, also called Kashi, is a Hindu pilgrimage city on the Ganges River.
 
-His writings and the prayers traditionally attributed to him show several ways of approaching Hanuman Ji: remembering his service to Shri Ram, praising his qualities, seeking protection and asking for relief from suffering.
+Tulsidas wrote in **Awadhi** and **Braj Bhasha**, languages of northern India. His works include *Ramcharitmanas*, *Vinaya Patrika*, *Kavitavali*, *Gitavali* and *Dohavali*. His birth year and birthplace remain uncertain. Many familiar stories about his life come from biographies written by later devotees who wanted to show what his faith meant to them. [A study of the lives of Tulsidas](https://hasp.ub.uni-heidelberg.de/catalog/view/1155/2143/104365#page=1)
 
 <a id="2-how-did-ratnavali-change-his-direction"></a>
 
 ## 2. A turning toward devotion: the Ratnavali tradition
 
-A widely told account remembers Tulsidas as deeply attached to his wife, **Ratnavali**. After he makes a difficult journey to see her, she challenges him to direct such powerful love toward Shri Ram. [Philip Lutgendorf recounts this as a legend](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html).
+A widely told account says that when Tulsidas's wife, **Ratnavali**, was staying with her family, he made a difficult journey at night across the flooded Yamuna River to see her. She asked him what might happen if he loved Shri Ram with as much determination as he had shown in coming to see her. [Philip Lutgendorf’s account of the legend](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html), [devotional retelling](https://anantasatsang.org/scripture/bhaktamal/230)
 
-This gives context to the devotional life in which Hanuman Ji is remembered as his guide. The next account brings that guiding role into focus.
+The story remembers her words as a turning point. Tulsidas begins to devote his life to Shri Ram. Stories of his later life remember Hanuman Ji as his guide in that devotion.
 
 <a id="3-how-did-hanuman-ji-guide-him-toward-shri-ram"></a>
 
 ## 3. How does Hanuman Ji guide a devotee toward Shri Ram?
 
-In a [devotional telling of the Chitrakoot tradition](https://anantasatsang.org/scripture/bhaktamal/230), Tulsidas asks Hanuman Ji for **darshan — an encounter with the divine presence — of Shri Ram**. Hanuman Ji directs him to Chitrakoot. When Shri Ram and Lakshman pass before him without being recognized, Hanuman Ji explains whom he has seen and helps prepare him for another encounter.
+**Chitrakoot** (roughly *chit-ruh-KOOT*) is a pilgrimage area on the border of Uttar Pradesh and Madhya Pradesh in India. The *Ramayana* tells of Shri Ram spending part of his exile there. In a much later devotional story, Tulsidas asks Hanuman Ji for **darshan** (roughly *DUHR-shuhn*), the experience of seeing and being in the presence of the divine. He longs to see Shri Ram, and Hanuman Ji directs him to Chitrakoot. [Chitrakoot pilgrimage sites](https://satna.nic.in/en/tourist-place/chitrakoot-dham/), [the devotional telling](https://anantasatsang.org/scripture/bhaktamal/230)
 
-The account portrays Hanuman Ji as a patient guide: he helps a devotee recognize and draw closer to Shri Ram. His guidance expresses the same devotion that gives his service in the Ramayana its purpose.
+Two princes ride past Tulsidas, and he fails to recognize Shri Ram and his younger brother Lakshman. Hanuman Ji tells him who they were and promises him another chance. In this telling, Tulsidas later sees Shri Ram and Sita on the banks of the Mandakini River and recognizes them. Hanuman Ji's patient guidance helps Tulsidas draw closer to Shri Ram. [Chitrakoot account](https://anantasatsang.org/scripture/bhaktamal/230)
 
 ![Hanuman Ji beside Tulsidas on a wooded riverbank, gently directing his attention toward Shri Ram and Lakshman farther along the path.](../assets/images/chitrakoot-hanuman-ji-guidance.png)
 
@@ -47,13 +43,13 @@ The account portrays Hanuman Ji as a patient guide: he helps a devotee recognize
 
 ## 4. How do the writings portray Hanuman Ji?
 
-These works show Hanuman Ji through narrative, praise and personal appeals. The Hanuman Chalisa, Sankat Mochan Hanumanashtak and Bajrang Baan are traditionally attributed to Tulsidas; an attribution alone does not establish a composition date or occasion. Where the background is uncertain, the words still reveal how the devotee approaches Hanuman Ji.
+These works show how devotees relate to Hanuman Ji. In the story of Shri Ram, Hanuman Ji brings hope to Sita. In poems and prayers, devotees ask him for help with fears and hardships of their own. Tradition credits Tulsidas with the *Hanuman Chalisa*, *Sankat Mochan Hanumanashtak* and *Bajrang Baan*. The exact circumstances in which these prayers were written remain uncertain.
 
 <a id="ramcharitmanas-and-sundar-kaand-telling-shri-rams-story"></a>
 
 ### Ramcharitmanas and Sundar Kaand: strength in service
 
-**Sundar Kaand is the fifth Kanda of Ramcharitmanas.** Hanuman Ji crosses the ocean, reassures Sita Mata in Lanka and returns with news for Shri Ram. His courage, judgment and strength serve a purpose: carrying out Shri Ram's work and bringing hope to Sita Mata. Explore the [Sundar Kaand collection](https://hanumanji.ai/sundar-kaand/?lang=en) for this portrayal of devotion through action.
+**Sundar Kaand** is the fifth book of the *Ramcharitmanas*, Tulsidas's telling of the Ramayana. In this part of the story, Ravan, the king of Lanka, is holding Sita captive. Hanuman Ji crosses the ocean to find her. He gives her Shri Ram's ring so she knows who sent him, reassures her and returns to Shri Ram with news. [Read Sundar Kaand](https://hanumanji.ai/sundar-kaand/?lang=en)
 
 [Part 2](02-hanuman-ji-in-the-ramayana.md#what-inspired-tulsidas-to-write-the-ramcharitmanas) introduces Ramcharitmanas and Tulsidas's reasons for telling Shri Ram's story.
 
@@ -62,13 +58,13 @@ These works show Hanuman Ji through narrative, praise and personal appeals. The 
 
 ### Hanuman Chalisa: praise and trust
 
-The Hanuman Chalisa gathers Hanuman Ji's qualities, deeds and devotion to Shri Ram into a prayer of praise and appeal. The strength celebrated in his story becomes strength that a devotee asks him to share.
+The *Hanuman Chalisa* is a prayer of praise and appeal, built around forty verses called **chaupais**. The devotee remembers the strength Hanuman Ji uses in Shri Ram's service and asks him to share that strength when life is difficult. [Read the Hanuman Chalisa](https://hanumanji.ai/chalisa/?lang=en)
 
 <a id="the-story-as-it-is-told"></a>
 
-A popular composition tradition places Tulsidas in prison under Akbar. He turns to Hanuman Ji in prayer; a troop of monkeys overwhelms the imperial establishment, leading to his release. Devotees understand this as Hanuman Ji coming to the aid of Shri Ram's devotee.
+A story told by devotees links the prayer to **Akbar**, a Mughal emperor who ruled much of the Indian subcontinent in the 1500s. In the story, Akbar asks Tulsidas to perform a miracle and imprisons him when he declines. Tulsidas prays to Hanuman Ji. Monkeys swarm the city, and Akbar orders Tulsidas released. Devotees tell the story as an example of Hanuman Ji coming to the aid of someone devoted to Shri Ram. [Akbar’s reign](https://www.iranicaonline.org/articles/akbar-i-mughal-india/), [devotional retelling](https://anantasatsang.org/scripture/bhaktamal/230)
 
-**The prison story is a devotional tradition.** The Chalisa does not describe its own composition circumstances. The sources reviewed here do not establish its exact date, place or immediate occasion of composition.
+The prison story is a devotional tradition. The Chalisa itself praises Hanuman Ji and asks for his help. Its exact date, place and occasion of composition remain uncertain.
 
 <a id="hanuman-bahuk-turning-to-hanuman-ji-in-bodily-pain"></a>
 
@@ -76,13 +72,13 @@ A popular composition tradition places Tulsidas in prison under Akbar. He turns 
 
 Hanuman Bahuk's **44 verses** praise Hanuman Ji's strength and service while making intimate appeals for help. In [stanza 20](https://stotranidhi.com/hi/hanuman-bahuk-tulasidas-krutam-in-hindi/), the speaker asks for relief from arm pain; stanza 37 describes suffering by day and night.
 
-Here, Hanuman Ji is approached with vulnerability as well as admiration. The power that served Shri Ram becomes a source of hope for someone in pain. The [Hanuman Bahuk collection](https://hanumanji.ai/hanuman-bahuk/?lang=en) explores that relationship further.
+The speaker trusts Hanuman Ji enough to tell him how much it hurts. The strength praised in the Ramayana becomes a source of hope for someone in pain. [Read Hanuman Bahuk](https://hanumanji.ai/hanuman-bahuk/?lang=en)
 
 <a id="sankat-mochan-hanumanashtak-remembering-rescue-and-asking-for-help"></a>
 
 ### Sankat Mochan Hanumanashtak: the remover of distress
 
-**Ashtak** means eight verses; **Sankat Mochan** describes Hanuman Ji as the remover of distress. The [hymn](https://sanskritdocuments.org/doc_z_otherlang_hindi/sankatamochana.html) recalls his acts of rescue, including bringing news of Sita Mata and saving Lakshman. Its final stanza asks him to help the speaker too.
+**Ashtak** means a set of eight verses. **Sankat Mochan**, “remover of distress,” is a name devotees give Hanuman Ji. The hymn recalls how he brought news of Sita and helped save Shri Ram's brother Lakshman after he was wounded in battle. Its final verse asks Hanuman Ji to help the speaker too. [Hymn text](https://sanskritdocuments.org/doc_z_otherlang_hindi/sankatamochana.html)
 
 Remembering how Hanuman Ji helped others becomes an expression of trust in his care. Continue with the [Hanumanashtak collection](https://hanumanji.ai/sankat-mochan-hanumanashtak/?lang=en).
 
@@ -90,7 +86,7 @@ Remembering how Hanuman Ji helped others becomes an expression of trust in his c
 
 ### Bajrang Baan: a protector called upon urgently
 
-**Baan** means an arrow. The prayer's urgent voice calls on Hanuman Ji to come quickly to the devotee's aid, recalling his actions in Lanka and invoking his relationship with Shri Ram. Hanuman Ji is approached as a powerful protector whose help the speaker deeply needs.
+**Bajrang** is a name for Hanuman Ji, and **baan** means “arrow.” The devotee remembers Hanuman Ji's deeds in Lanka and calls on him to come quickly. It is a prayer for protection when help feels urgent.
 
 The [linked edition](https://sanskritdocuments.org/doc_z_otherlang_hindi/bajarangabaaNHindi.html) notes variations in wording and sequence. Explore the [Bajrang Baan collection](https://hanumanji.ai/bajrang-baan/?lang=en) for the prayer's appeals.
 
@@ -99,13 +95,13 @@ The [linked edition](https://sanskritdocuments.org/doc_z_otherlang_hindi/bajaran
 
 ## 5. What does it mean to welcome Hanuman Ji into the heart?
 
-Chaupai 40 of the Hanuman Chalisa brings this relationship into a personal request:
+[Chaupai 40](https://hanumanji.ai/chalisa/chaupai-40/?lang=en), the last of the Chalisa's forty chaupais, brings this relationship into a personal request.
 
 > तुलसीदास सदा हरि चेरा। कीजै नाथ हृदय महँ डेरा॥
 
-Tulsidas calls himself Hari's devoted servant and asks Hanuman Ji to dwell in his heart. Hanuman Ji is welcomed as an abiding presence in the devotee's life.
+**Hari** is a name for Vishnu. Here, Tulsidas calls himself the devoted servant of Shri Ram, whom Hindus revere as Vishnu in human form. He asks Hanuman Ji to dwell in his heart, a way of asking Hanuman Ji to stay close throughout his life.
 
-The second opening doha offers another expression of trust: the devotee remembers Hanuman Ji and asks for strength, discernment and learning. Together, the passages show a relationship of humility, guidance and devotion. [Read the dohas and chaupai 40](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf); Part 4 explores how to read the prayer as a whole.
+In the [second opening doha](https://hanumanji.ai/chalisa/doha-02/?lang=en), a short couplet, the devotee remembers Hanuman Ji and asks for strength, good judgment and learning. Together, the passages show how a prayer can ask for help and welcome Hanuman Ji into daily life. [Read the dohas and chaupai 40 together](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf)
 
 ## Reflection and Connection
 
