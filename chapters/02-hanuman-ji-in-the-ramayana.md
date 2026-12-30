@@ -2,7 +2,7 @@
 
 ## Why do we hear different versions of Hanuman Ji’s story?
 
-The *Ramayana* is an ancient epic from India and a sacred story in Hindu tradition. It follows **Shri Ram**, a prince of Ayodhya, a city in northern India. To honour a promise his father made, Shri Ram goes into exile. His wife **Sita** and younger brother **Lakshman** join him in the forest. **Ravan**, the ruler of the island kingdom of Lanka in the epic, takes Sita captive.
+The *Ramayana* (roughly *rah-MAH-yuh-nuh*) is an ancient epic from India and a sacred story in Hindu tradition. It follows **Shri Ram**, a prince of Ayodhya, a city in northern India. To honour a promise his father made, Shri Ram goes into exile. His wife **Sita** and younger brother **Lakshman** join him in the forest. **Ravan**, the ruler of the island kingdom of Lanka in the epic, takes Sita captive.
 
 While searching for her, the brothers meet Hanuman Ji, one of the monkey-like beings the epic calls **vanaras**. Hanuman Ji becomes Shri Ram’s ally and messenger. He crosses the ocean to find Sita and brings news of her back to Shri Ram. With the help of his allies, Shri Ram defeats Ravan, and he and Sita return to Ayodhya. [Ramayana overview, UC Berkeley](https://orias.berkeley.edu/resources-teachers/monomyth-heros-journey-project/ramayana)
 
@@ -12,7 +12,7 @@ This story has been told in many languages and shared through books, performance
 
 **Ramayana** means **“Rama’s journey.”** Rama is another way you may see Shri Ram’s name written. The title is used for many tellings of his story. [Introduction to the complete English translation](https://divinity-adhoc.library.yale.edu/RG310-Hein/9780691206868.pdf#page=2)
 
-This guide focuses on two works. The **Valmiki Ramayana**, traditionally attributed to the sage and poet Valmiki, is in **Sanskrit**, a classical language of India. Centuries later, the poet Tulsidas retold the story in the **Ramcharitmanas**, a devotional poem written mainly in **Awadhi**, a language spoken in northern India.
+This guide focuses on two works. The **Valmiki Ramayana**, traditionally attributed to the sage and poet Valmiki (roughly *vaal-MEE-kee*), is in **Sanskrit**, a classical language of India. Centuries later, the poet Tulsidas retold the story in the **Ramcharitmanas** (roughly *raam-chuh-rit-MAA-nuhs*), a devotional poem written mainly in **Awadhi**, a language spoken in northern India.
 
 ![Two of the many tellings of Shri Ram’s story: Valmiki Ramayana, attributed to Maharishi Valmiki, is in Sanskrit and explores Shri Ram’s life, dharma and Hanuman Ji’s service. Ramcharitmanas, by Goswami Tulsidas, retells the story in Awadhi with an emphasis on devotion and grace.](../assets/images/ramayana-two-tellings-v2.png)
 
