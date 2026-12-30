@@ -2,7 +2,9 @@
 
 ## Who is Hanuman Ji and why is he revered?
 
-Hanuman Ji is a Hindu deity revered for his courage, wisdom and devotion. He serves Shri Ram, a prince in the *Ramayana*, an ancient Hindu epic. Hindu tradition tells of Vishnu, the god who protects the world, taking human form as Shri Ram. When Ravan takes Shri Ram's wife Sita captive in his island kingdom of Lanka, Hanuman Ji crosses the ocean to find her.
+Hanuman Ji is a Hindu deity revered for his courage, wisdom and devotion. His name is **Hanuman** (हनुमान). **Ji** (जी) is added as a sign of respect. You can say **Hanuman Ji** roughly as *huh-noo-MAHN jee*.
+
+He serves Shri Ram, a prince in the *Ramayana*, an ancient Hindu epic. Hindu tradition tells of Vishnu, the god who protects the world, taking human form as Shri Ram. When Ravan takes Shri Ram's wife Sita captive in his island kingdom of Lanka, Hanuman Ji crosses the ocean to find her.
 
 Many devotees pray to Hanuman Ji for courage and protection and recite the [Hanuman Chalisa](https://hanumanji.ai/chalisa/?lang=en), a hymn in his praise. His search for Sita shows how **bhakti** (devotion) leads to **seva** (service). His love for Shri Ram gives him a reason to use his strength and intelligence to help someone in need.
 
@@ -20,7 +22,7 @@ In Hindu tradition, Shri Ram and Hanuman Ji's story takes place in the **Treta Y
 
 Before Shri Ram was born, a powerful king named **Ravan** ruled the island kingdom of Lanka. He used his power to harm people and challenge the gods. The gods asked **Brahma**, the creator deity in Hindu tradition, for help. Brahma explained that he had granted Ravan a boon, a promise that gods and other powerful beings could never kill him. Ravan thought humans were too weak to harm him and left them out of his request. Brahma pointed out that a human could therefore defeat him.
 
-When **Vishnu**, the Hindu deity who protects and sustains the world, arrived, the assembled gods asked him to take human birth and defeat Ravan. Vishnu agreed. He would be born as Shri Ram, the son of King Dasharatha, who ruled Ayodhya, a city in northern India. ([Valmiki Ramayana, Book 1, chapter 15](https://www.valmikiramayan.net/utf8/baala/sarga15/balaroman15.htm))
+When **Vishnu**, the Hindu deity who protects and sustains the world, arrived, the assembled gods asked him to take human birth and defeat Ravan. Vishnu agreed. He would be born as Shri Ram, the son of King Dasharatha. Dasharatha ruled Ayodhya, a city in northern India. ([Valmiki Ramayana, Book 1, chapter 15](https://www.valmikiramayan.net/utf8/baala/sarga15/balaroman15.htm))
 
 Brahma asked the gods to have children who would one day help Shri Ram. Among those children were the **vanaras**, monkey-like beings in the epic. One was Hanuman Ji, whose divine father was **Vayu Dev**, the god of the wind. Hanuman Ji was especially strong, swift and clever, and he would use those gifts in Shri Ram's service. ([Valmiki Ramayana, Book 1, chapter 17](https://www.valmikiramayan.net/utf8/baala/sarga17/balaroman17.htm))
 
@@ -28,11 +30,11 @@ Brahma asked the gods to have children who would one day help Shri Ram. Among th
 
 Hanuman Ji's mother is **Anjana**, and his father **Kesari** is a vanara chief. **Vayu Dev** helps bring about his birth and is revered as his divine father. This is why Hanuman Ji is called **Vayu Putra**, or son of Vayu.
 
-Some devotional traditions also revere Hanuman Ji as an **ansh**, or divine aspect, of Bhagwan Shiva. The [birth accounts below](#how-was-he-born) explain this connection.
+Some devotional traditions also revere Hanuman Ji as an **ansh**, or divine aspect, of Shiva, one of Hinduism's principal deities. The [birth accounts below](#how-was-he-born) explain this connection.
 
 ## How was he born?
 
-Jambavan, a wise elder who helps in the search for Sita, tells Hanuman Ji the story of his birth. In his account, Vayu describes a union with Anjana through the mind and assures her that she will bear a son with exceptional strength and intelligence. Anjana later gives birth in a mountain cave. ([Kishkindha Kanda, sarga 66, verses 17–20](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
+During the search for Sita, **Jambavan**, a wise bear chief, tells Hanuman Ji the story of his birth. In his account, Vayu describes a union of the mind with Anjana and promises her a son with exceptional strength and intelligence. Anjana later gives birth in a mountain cave. ([Kishkindha Kanda, sarga 66, verses 17–20](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
 
 The *Shiva Purana*, a sacred Hindu text about Shiva, tells another birth story. In it, Shiva takes form as Hanuman Ji through Anjana to assist Shri Ram. This account helps explain why some devotees also call Hanuman Ji an **avatar**, or divine incarnation, of Shiva. ([Shiva Purana, Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
 
@@ -74,7 +76,7 @@ Much later, the search party learns that Sita is in Lanka, across the ocean. **J
 
 ## How did Surya Dev become his teacher?
 
-In a traditional telling, **Anjana encourages Hanuman Ji to seek Surya Dev, the Sun deity, as his guru, or teacher**. As Surya travels across the sky, he sees what happens throughout the world. Eager to learn, Hanuman Ji asks him to teach him the scriptures.
+In a traditional telling, **Anjana encourages Hanuman Ji to seek Surya Dev, the Sun deity, as his guru, or teacher**. As Surya travels across the sky, he sees what happens throughout the world. Eager to learn, Hanuman Ji asks to study the scriptures with him.
 
 Surya explains the difficulty: his duties require him to keep travelling across the sky, so he cannot stop for lessons.
 
@@ -84,17 +86,19 @@ The fuller conversation is a traditional retelling; the scriptural passages esta
 
 ## How did Hanuman Ji become connected with Sugriv?
 
-**Sugriv** is a vanara prince whose older brother **Vali** rules the kingdom of Kishkindha. In the Ramayana, Sugriv is the son of Surya, and Vali is the son of Indra. The *Shiva Purana* says that after his studies Hanuman Ji followed Surya's guidance, took Anjana's permission and became Sugriv's minister. ([Bala Kanda, sarga 17, verse 10](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga17/balaroman17.htm), [Shiva Purana, Shatarudra Samhita, section 20, verses 12–14](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
+**Sugriv** is a vanara prince whose older brother **Vali** rules the kingdom of Kishkindha. In the Ramayana, Sugriv is the son of Surya, and Vali is the son of Indra. The *Shiva Purana* says that after his studies Hanuman Ji followed Surya's guidance and, with Anjana's permission, became Sugriv's trusted adviser. ([Bala Kanda, sarga 17, verse 10](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga17/balaroman17.htm), [Shiva Purana, Shatarudra Samhita, section 20, verses 12–14](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
 
 A devotional retelling explains this through **guru-dakshina**, an offering of gratitude to one's teacher. After completing his studies, Hanuman Ji insists on offering something to Surya. Surya asks him to support and protect Sugriv. Hanuman Ji's service becomes his expression of gratitude. ([Traditional retelling](https://www.hinduscriptures.in/gods/devta/hanuman))
 
-After a dispute, Vali drives Sugriv out of Kishkindha. Sugriv takes refuge on Mount Rishyamuka with Hanuman Ji still at his side. Meanwhile, Shri Ram and his younger brother **Lakshman** are searching for Sita. When Sugriv spots the brothers approaching, he fears Vali sent them and asks Hanuman Ji to find out who they are. ([Kishkindha Kanda, sarga 10](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga10/kishkindharoman10.htm), [Kishkindha Kanda, sarga 2](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga2/kishkindharoman2.htm))
+Sugriv later tells Shri Ram how the brothers fell out. When Vali failed to return from a fight in a cave, Sugriv believed he had died, and the ministers made Sugriv king. Vali returned and accused Sugriv of taking his throne. He drove Sugriv out of Kishkindha. Sugriv fled to Mount Rishyamuka, where Hanuman Ji stayed with him. ([Kishkindha Kanda, sarga 10](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga10/kishkindharoman10.htm))
+
+Meanwhile, Shri Ram and his younger brother **Lakshman** are searching for Sita. When Sugriv spots the brothers approaching, he fears Vali sent them and asks Hanuman Ji to find out who they are. ([Kishkindha Kanda, sarga 2](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga2/kishkindharoman2.htm))
 
 ## What happens when Hanuman Ji meets Shri Ram?
 
 In the *Valmiki Ramayana*, Hanuman Ji approaches the brothers disguised as an ascetic, someone who has given up ordinary comforts for spiritual practice. Shri Ram praises his learning and careful speech. Hanuman Ji then brings the brothers to Sugriv. Their friendship gives each a way forward. Shri Ram agrees to help Sugriv regain his kingdom, and Sugriv promises to help find Sita. ([Kishkindha Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm), [sarga 5](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga5/kishkindharoman5.htm), [sarga 7](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga7/kishkindharoman7.htm))
 
-In the *Ramcharitmanas*, Tulsidas's devotional retelling of the Ramayana, Hanuman Ji recognizes Shri Ram, falls at his feet and expresses his dependence on Shri Ram's grace. ([Kishkindha Kanda, around doha 2](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Kiskindha-Kand.pdf#page=4))
+In the *Ramcharitmanas*, a devotional retelling of the Ramayana by the Hindu poet Tulsidas, Hanuman Ji recognizes Shri Ram, falls at his feet and expresses his dependence on Shri Ram's grace. ([Kishkindha Kanda, around doha 2](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Kiskindha-Kand.pdf#page=4))
 
 Devotional tradition understands this meeting as the unfolding of his divine purpose. Sugriv facilitates the encounter, while Jambavan later helps him recognize his strength. **Hanuman Ji's relationship with Shri Ram gives his knowledge, strength and actions their direction.**
 
@@ -106,13 +110,13 @@ His first meeting with Shri Ram begins the service celebrated throughout the Cha
 
 ### What about the eight siddhis and nine nidhis?
 
-After Hanuman Ji crosses the ocean, he finds Sita in **Ashok Vatika**, a garden in Lanka where Ravan holds her captive. Hanuman Ji shows her Shri Ram's ring to assure her that he has come as Shri Ram's messenger. Sita, affectionately called **Sita Mata** and also known as **Janaki**, blesses him. ([Valmiki Ramayana, Sundara Kanda, sarga 36](https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga36/sundara_36_prose.htm), [Ramcharitmanas, Sundara Kanda, following doha 16](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Sundar-Kand.pdf#page=10))
+After Hanuman Ji crosses the ocean, he finds Sita in **Ashok Vatika**, a garden in Lanka where Ravan holds her captive. Hanuman Ji shows her Shri Ram's ring to assure her that he has come as Shri Ram's messenger. Sita blesses him. Devotees call her **Sita Mata**, or Mother Sita. She is also called **Janaki**, meaning daughter of King Janak. ([Valmiki Ramayana, Sundara Kanda, sarga 36](https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga36/sundara_36_prose.htm), [Ramcharitmanas, Sundara Kanda, following doha 16](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Sundar-Kand.pdf#page=10))
 
 Read the available verses from Hanuman Ji's journey in [Sundar Kaand](https://hanumanji.ai/sundar-kaand/?lang=en).
 
 Before unpacking the verse:
 
-- **Siddhi (सिद्धि)** means **accomplishment or attainment**; here it refers to an extraordinary yogic ability. ([Sanskrit meaning](https://yogastudies.org/sanskrit/siddhi/))
+- **Siddhi (सिद्धि)** means **accomplishment or attainment**. Here it refers to an extraordinary ability described in yoga traditions, such as becoming very small or very light. ([Sanskrit meaning](https://yogastudies.org/sanskrit/siddhi/))
 - **Nidhi (निधि)** means **treasure or a store of wealth**. ([Sanskrit meaning](https://kosha.sanskrit.today/word/sa/%E0%A4%A8%E0%A4%BF%E0%A4%A7%E0%A4%BF))
 
 [Chaupai 31](https://hanumanji.ai/chalisa/chaupai-31/?lang=en) says:
@@ -122,7 +126,7 @@ Before unpacking the verse:
 >
 > *Ashta siddhi nau nidhi ke data, asa bar din Janaki mata.*
 
-In plain language: Sita Mata grants Hanuman Ji the boon of **bestowing the eight siddhis and nine nidhis**. *Data* means “giver” or “bestower.” ([Hanuman Chalisa, chaupai 31](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf))
+In plain language: Sita Mata gives Hanuman Ji the ability to grant the eight siddhis and nine nidhis to others. *Data* means “giver.” ([Hanuman Chalisa, chaupai 31](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf))
 
 In the *Ramcharitmanas*, Hanuman Ji credits Shri Ram's grace for his abilities. Sita Mata blesses him with strength, virtue, freedom from ageing and death, and Shri Ram's continuing grace. ([Sundara Kanda, chaupais following doha 16, PDF page 10](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Sundar-Kand.pdf#page=10))
 
@@ -240,6 +244,7 @@ Later, Shri Ram recognizes this learning through his command of language. ([Kish
 <summary>Devotion, names, festivals and birthplace traditions</summary>
 
 - [Oxford Research Encyclopedia of Religion: Hanuman](https://academic.oup.com/reference/62357/reference-article-abstract/554518489) and [Durham University: The Story of Hanuman](https://www.durham.ac.uk/things-to-do/media/things-to-do/learn/online-resources/secondary-school-resources/The-Story-of-Hanuman.pdf#page=1) introduce Hanuman Ji's role in the Ramayana and the devotion he inspires.
+- [Rekhta Dictionary: Hanuman Ji](https://www.rekhtadictionary.com/meaning-of-hanuumaan-jii?lang=hi) records the name with its respectful form.
 - [Sanskrit dictionary: Hanumat](https://kosha.app/word/sa/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A5%8D?q=%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A4%BE&scope=kosha): the name's association with a prominent or large jaw.
 - [Drik Panchang: Hanuman Jayanti](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html): festival background and regional observances. The celebration's lunar date does not establish a historical birth year.
 - [Karnataka Tourism: Anjanadri Hill](https://karnatakatourism.org/en/attractions/anjanadri-hill/): the Hampi-area birthplace tradition.
