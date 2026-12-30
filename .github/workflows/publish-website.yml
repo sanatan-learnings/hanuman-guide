@@ -1,0 +1,69 @@
+name: Publish guide to Hanumanji.ai
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      guide_revision:
+        description: Full guide commit SHA for rollback, or leave blank to publish main
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guide-website-source
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Check website dispatch configuration
+        env:
+          WEBSITE_PUBLISH_TOKEN: ${{ secrets.WEBSITE_PUBLISH_TOKEN }}
+        run: |
+          if [[ -z "$WEBSITE_PUBLISH_TOKEN" ]]; then
+            echo "::error::Configure WEBSITE_PUBLISH_TOKEN before publishing the guide."
+            exit 1
+          fi
+      - name: Select the guide commit for publication
+        id: guide
+        env:
+          REQUESTED_REVISION: ${{ inputs.guide_revision }}
+        run: |
+          main_ref=$(git ls-remote origin refs/heads/main)
+          main_revision=${main_ref%%$'\t'*}
+          [[ "$main_revision" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          if [[ "$GITHUB_EVENT_NAME" == 'push' && "$GITHUB_SHA" != "$main_revision" ]]; then
+            echo "A newer main commit has its own publication run."
+            exit 0
+          fi
+          revision=${REQUESTED_REVISION:-$GITHUB_SHA}
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          if ! git merge-base --is-ancestor "$revision" "$main_revision"; then
+            echo "::error::The guide revision must be a commit on main."
+            exit 1
+          fi
+          ref=refs/heads/website-source
+          current_ref=$(git ls-remote origin "$ref")
+          current_revision=${current_ref%%$'\t'*}
+          if [[ -n "$REQUESTED_REVISION" ]]; then
+            git push --force-with-lease="$ref:$current_revision" origin "$revision:$ref"
+          else
+            git push origin "$revision:$ref"
+          fi
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+      - name: Start the website build
+        if: steps.guide.outputs.revision != ''
+        env:
+          GH_TOKEN: ${{ secrets.WEBSITE_PUBLISH_TOKEN }}
+          GUIDE_REVISION: ${{ steps.guide.outputs.revision }}
+        run: |
+          gh workflow run pages.yml --repo sanatan-learnings/hanuman-gpt --ref main -f "guide_revision=$GUIDE_REVISION"
+          echo "Requested website publication for guide commit $GUIDE_REVISION." >> "$GITHUB_STEP_SUMMARY"

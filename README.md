@@ -42,7 +42,7 @@ Read the website’s [Learn hub](https://hanumanji.ai/learn/?lang=en) for the in
 
 ## Feedback
 
-Share questions, suggested corrections and source references in [GitHub Issues](https://github.com/sanatan-learnings/hanuman-guide/issues). Please identify the chapter and passage. Contributions can be proposed through a pull request. See the [editorial guide](docs/editorial-guide.md) for our chapter structure and approach. Contributors should keep the shared introduction distinct from text-specific paths and propose chapter changes here before updating the website’s pinned snapshots.
+Share questions, suggested corrections and source references in [GitHub Issues](https://github.com/sanatan-learnings/hanuman-guide/issues). Please identify the chapter and passage. Contributions can be proposed through a pull request. See the [editorial guide](docs/editorial-guide.md) for our chapter structure and approach. A merge to main starts the Hanumanji.ai build.
 
 ## License
 
