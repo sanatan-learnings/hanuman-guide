@@ -8,7 +8,7 @@ Keep editorial instructions in the guide and reader-facing explanations in the c
 
 Preserve source links, graphics, attribution and chapter navigation during edits. Verify the changed content and links before reporting completion.
 
-Use **Hanuman Ji** (हनुमान जी) when referring to him in authored prose, headings and UI labels. Preserve scripture, exact quotations, published work titles, creator credits, domains, URLs and code/file identifiers. Keep the guide navigation and website import metadata aligned; website updates require a reviewed pin/import change, not direct edits to generated snapshots.
+Use **Hanuman Ji** (हनुमान जी) when referring to him in authored prose, headings and UI labels. Preserve scripture, exact quotations, published work titles, creator credits, domains, URLs and code/file identifiers. Merging guide changes starts website publication. Coordinate website registry changes for renamed chapters or changes to navigation.
 
 Number the main reading path 1–6 in storytelling order; keep chronology in an unnumbered Appendix and identify Part 6 as in development. Match chapter filename prefixes to Parts 1–6; use `appendix-yugas-and-chronology.md` for chronology. Update source links and consumer import mappings together when renaming files. Preserve website URLs and export IDs.
 

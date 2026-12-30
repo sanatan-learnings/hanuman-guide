@@ -16,7 +16,11 @@ Use **Hanuman Ji** (हनुमान जी) for references to him in authored
 
 The recommended first-time reading sequence is **Meet Hanuman Ji → Hanuman Ji in the Ramayana → Tulsidas and Hanuman Ji → Understanding the Hanuman Chalisa → A guided journey through the Hanuman Chalisa → Learning from Hanuman Ji in everyday life when published**. Label the first group **Start here**. Keep **The world of Hanuman Ji: yugas and chronology** under **Appendix**, outside the required sequence. Number the main chapters 1–6 in that storytelling order; Part 6 remains in development. Chronology is unnumbered optional background. Chapter filename prefixes follow the main reading order (`01`–`06`); chronology uses `appendix-yugas-and-chronology.md`. Website URLs and export IDs remain stable identifiers and must not be derived from filename prefixes. Keep README ordering, chapter transitions, footers and website navigation consistent with this path. Do not send a reader to an in-development chapter as the next published lesson.
 
-Change source prose and navigation here first. The website imports a pinned source revision; a merge here alone does not update it. Coordinate a website PR that updates the pin, imports snapshots and aligns the Learn registry/menu/pagination. When chapter files are renamed, update the consumer registry’s `source` values and regenerate snapshots from the merged source revision. Keep the consumer’s existing chapter `number`, `route`, slug and export IDs; use `display_number` for the reading order. Remove obsolete generated snapshots during that reviewed import. Record this convention in AGENTS.md by linking to this section, keeping the fuller rationale here.
+Edit chapter prose and graphics in the guide. Merging to `main` sends the
+exact guide commit to Hanumanji.ai for validation and publication. Coordinate
+a website registry change and refresh the local snapshots when renaming chapter
+files or changing navigation. Preserve the existing website chapter `number`,
+`route`, slug and export IDs, and use `display_number` for the reading order.
 
 Each chapter title and opening must make its connection with Hanuman Ji clear. Use natural, descriptive chapter titles and corresponding filenames; do not force “Hanuman Ji” to the start of every title or filename. Retain the established name “Hanuman Chalisa”. Introduce the Ramayana through the sources of his story, Tulsidas through his devotion to Hanuman Ji and Shri Ram, and chronology through the setting of Hanuman Ji’s story. Use **Hanuman Ji** as the website banner heading; retain **Hanumanji.ai** as the domain and footer identity.
 
@@ -99,4 +103,7 @@ Apply these checks in proportion to the change. Keep the agreed structure and th
 
 The repository is named `hanuman-guide`; the public title is **Hanuman Guide**. Preserve the original **Hanuman Chalisa Decoded — Sanatan Learnings and contributors** credit alongside the current identity and retain individual creator credits, source links, CC BY-SA 4.0 licensing and third-party exclusions.
 
-Chapter prose and graphics are maintained here. The website imports reviewed source commits through its pinned workflow; never hand-edit imported chapter snapshots. Keep website routes and export IDs stable during this identity migration. See the [migration review](repository-migration.md) for sequencing, verification and separate editorial follow-ups.
+The website imports the guide commit selected by the publication workflow.
+See the [website publishing guide](https://github.com/sanatan-learnings/hanuman-gpt/blob/main/docs/guides/chalisa-learning.md#content-source-and-updates)
+for setup and rollback, and the [migration review](repository-migration.md) for
+the repository rename.
