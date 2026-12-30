@@ -2,7 +2,7 @@
 
 ## Who is Hanuman Ji and why is he revered?
 
-Hanuman Ji is a Hindu deity revered for his courage, wisdom and devotion. In the *Ramayana*, an ancient Hindu epic, he serves Shri Ram, who is revered as an incarnation of Vishnu. When Ravan, the king of Lanka, abducts Shri Ram's wife Sita, Hanuman Ji crosses the ocean to find her.
+Hanuman Ji is a Hindu deity revered for his courage, wisdom and devotion. He serves Shri Ram, a prince in the *Ramayana*, an ancient Hindu epic. Hindu tradition tells of Vishnu, the god who protects the world, taking human form as Shri Ram. When Ravan takes Shri Ram's wife Sita captive in his island kingdom of Lanka, Hanuman Ji crosses the ocean to find her.
 
 Many devotees pray to Hanuman Ji for courage and protection and recite the [Hanuman Chalisa](https://hanumanji.ai/chalisa/?lang=en), a hymn in his praise. His search for Sita shows how **bhakti** (devotion) leads to **seva** (service). His love for Shri Ram gives him a reason to use his strength and intelligence to help someone in need.
 
@@ -18,9 +18,11 @@ In Hindu tradition, Shri Ram and Hanuman Ji's story takes place in the **Treta Y
 
 ## Why was Hanuman Ji born?
 
-In the *Bala Kanda*, the opening book of the Valmiki Ramayana, the gods turn to Brahma, the creator deity, for help against Ravan, whose power brings suffering to sages and gods alike. Brahma had granted Ravan a boon, or divine blessing, that protected him from gods and other powerful beings. Ravan thought humans too weak to threaten him and left them out of his request. Vishnu agrees to be born as a human, Shri Ram, the son of King Dasharatha of Ayodhya, to defeat Ravan and restore dharma, the order that sustains life. ([Bala Kanda, sarga 15](https://www.valmikiramayan.net/utf8/baala/sarga15/balaroman15.htm))
+Before Shri Ram was born, Ravan was already using his power to harm people and challenge the gods. The gods asked **Brahma**, the creator deity in Hindu tradition, for help. Brahma had granted Ravan a boon, a promise that gods and other powerful beings could never kill him. Ravan left humans out of his request because he thought they were too weak to harm him.
 
-Brahma asks the gods to bring forth companions for Shri Ram among the **vanaras**, the monkey-like beings in the Ramayana. They are endowed with gifts such as courage, intelligence and strength. Among them is Hanuman Ji, son of the wind deity Vayu Dev, whom the epic singles out for his strength, speed and intelligence. These gifts will help him serve Shri Ram when their paths meet. ([Bala Kanda, sarga 17](https://www.valmikiramayan.net/utf8/baala/sarga17/balaroman17.htm))
+That meant a human could defeat Ravan. Vishnu chose to be born as Shri Ram, the son of King Dasharatha, who ruled Ayodhya, a city in northern India. As Shri Ram, Vishnu could put an end to Ravan's cruelty. ([Valmiki Ramayana, Book 1, chapter 15](https://www.valmikiramayan.net/utf8/baala/sarga15/balaroman15.htm))
+
+Brahma asked the gods to have children who would one day help Shri Ram. Among those children were the **vanaras**, monkey-like beings in the epic. One was Hanuman Ji, whose divine father was **Vayu Dev**, the god of the wind. Hanuman Ji was especially strong, swift and clever, and he would use those gifts in Shri Ram's service. ([Valmiki Ramayana, Book 1, chapter 17](https://www.valmikiramayan.net/utf8/baala/sarga17/balaroman17.htm))
 
 ## Who were his parents?
 
