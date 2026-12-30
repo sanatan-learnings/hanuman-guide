@@ -18,7 +18,7 @@ Hanuman Ji belongs to the Treta Yuga setting of Shri Ram's story. His exact birt
 
 ## Who were his parents?
 
-Hanuman Ji was born to **Anjana**, **Kesari's** wife, through **Vayu Dev's** divine intervention. **Kesari is recognized as his father, while Vayu is revered as his divine father**, giving him the name **Vayu Putra**, or son of Vayu.
+Hanuman Ji was born to **Anjana**, **Kesari's** wife, through **Vayu Dev's** divine intervention. **Kesari is recognized as his father, while Vayu is revered as his divine father**, giving him the name **Vayu Putra**, or son of Vayu. Hanuman Ji is also revered in some devotional traditions as an **ansh, or divine aspect, of Bhagwan Shiva**; the [birth accounts below](#how-was-he-born) explain this connection.
 
 Kesari is a vanara chief; vanaras are the monkey-like beings central to the Ramayana. Vayu Dev is the wind deity.
 
