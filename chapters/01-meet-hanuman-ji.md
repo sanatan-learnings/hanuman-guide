@@ -4,11 +4,9 @@
 
 Hanuman Ji is a Hindu deity revered for his courage, wisdom and devotion. In the *Ramayana*, an ancient Hindu epic, he serves Shri Ram, who is revered as an incarnation of Vishnu. When Ravan, the king of Lanka, abducts Shri Ram's wife Sita, Hanuman Ji crosses the ocean to find her.
 
-Hanuman Ji shows what devotion looks like in action. He uses his strength and intelligence to help others and serves Shri Ram with humility. Many devotees pray to Hanuman Ji for courage and protection and recite the *Hanuman Chalisa*, a hymn in his praise. This chapter follows his story from childhood to his first meeting with Shri Ram.
+Many devotees pray to Hanuman Ji for courage and protection and recite the [Hanuman Chalisa](https://hanumanji.ai/chalisa/?lang=en), a hymn in his praise. His search for Sita shows how **bhakti** (devotion) leads to **seva** (service). His love for Shri Ram gives him a reason to use his strength and intelligence to help someone in need.
 
-## How does this connect with me?
-
-Hanuman Ji's stories ask what we do with the abilities we discover. As he grows from a curious child into a trusted adviser and messenger, we see how he puts his learning and strength to work through **bhakti** (devotion) and **seva** (service).
+As the chapter follows Hanuman Ji from childhood to his first meeting with Shri Ram, consider how he learns to put his abilities to work for others.
 
 ## Where and when was he born?
 
@@ -18,9 +16,15 @@ In Hindu tradition, Shri Ram and Hanuman Ji's story takes place in the **Treta Y
 
 **Hanuman Jayanti is the festival celebrating Hanuman Ji's birth.** Devotees mark the day with prayers, recitation of the Hanuman Chalisa and visits to temples of Hanuman Ji; some also fast. It is commonly observed on **Chaitra Purnima**, the full moon of the Hindu month of Chaitra, roughly **March or April**, although regional traditions celebrate on other dates. ([Festival background](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html))
 
+## Why was Hanuman Ji born?
+
+In the *Bala Kanda*, the opening book of the Valmiki Ramayana, the gods turn to Brahma, the creator deity, for help against Ravan, whose power brings suffering to sages and gods alike. Brahma had granted Ravan a boon, or divine blessing, that protected him from gods and other powerful beings. Ravan thought humans too weak to threaten him and left them out of his request. Vishnu agrees to be born as a human, Shri Ram, the son of King Dasharatha of Ayodhya, to defeat Ravan and restore dharma, the order that sustains life. ([Bala Kanda, sarga 15](https://www.valmikiramayan.net/utf8/baala/sarga15/balaroman15.htm))
+
+Brahma asks the gods to bring forth companions for Shri Ram among the **vanaras**, the monkey-like beings in the Ramayana. They are endowed with gifts such as courage, intelligence and strength. Among them is Hanuman Ji, son of the wind deity Vayu Dev, whom the epic singles out for his strength, speed and intelligence. These gifts will help him serve Shri Ram when their paths meet. ([Bala Kanda, sarga 17](https://www.valmikiramayan.net/utf8/baala/sarga17/balaroman17.htm))
+
 ## Who were his parents?
 
-Hanuman Ji's mother is **Anjana**, and his father **Kesari** is a chief of the *vanaras*, the monkey-like beings in the Ramayana. **Vayu Dev**, the wind deity, helps bring about his birth and is revered as his divine father. This is why Hanuman Ji is called **Vayu Putra**, or son of Vayu.
+Hanuman Ji's mother is **Anjana**, and his father **Kesari** is a vanara chief. **Vayu Dev** helps bring about his birth and is revered as his divine father. This is why Hanuman Ji is called **Vayu Putra**, or son of Vayu.
 
 Some devotional traditions also revere Hanuman Ji as an **ansh**, or divine aspect, of Bhagwan Shiva. The [birth accounts below](#how-was-he-born) explain this connection.
 
@@ -50,11 +54,11 @@ As a child, Hanuman Ji mistakes the rising Sun for a fruit and leaps toward it. 
 
 The epic connects his name with the injured jaw. **Hanu** means “jaw,” and **Hanuman** is commonly explained as “one with a prominent or large jaw.” ([Sanskrit dictionary](https://kosha.app/word/sa/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A5%8D?q=%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A4%BE&scope=kosha))
 
-*Chaupai 18, one of the verses of the Hanuman Chalisa, recalls this Sun-as-fruit episode. Its devotional wording does not establish a scientific measurement of the Earth–Sun distance.*
+*[Chaupai 18](https://hanumanji.ai/chalisa/chaupai-18/?lang=en), one of the verses of the Hanuman Chalisa, recalls this Sun-as-fruit episode. Its devotional wording does not establish a scientific measurement of the Earth–Sun distance.*
 
 ## How did the gods bless him?
 
-To restore the world's breath, the gods go to **Brahma**, the creator deity. Brahma revives Hanuman Ji, and Vayu releases the wind. The gods then give Hanuman Ji special blessings, called **boons**. For example, Indra promises that his thunderbolt will never harm Hanuman Ji again. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
+To restore the world's breath, the gods go to **Brahma**. He revives Hanuman Ji, and Vayu releases the wind. The gods then grant Hanuman Ji a series of boons. For example, Indra promises that his thunderbolt will never harm Hanuman Ji again. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
 
 ![After Brahma revives Hanuman Ji and Vayu restores the wind, the gods bless him for his future service to Shri Ram. Indra grants protection from his vajra; Surya grants radiance, learning and eloquence; Varuna grants protection from his waters and noose; Yama grants freedom from disease and protection from being slain in battle; Shiva and Brahma grant protection from their weapons; Vishvakarma grants protection from the celestial weapons he creates.](../assets/images/hanumanji-divine-blessings-heptagon.png)
 
@@ -92,6 +96,8 @@ In the *Ramcharitmanas*, Tulsidas's devotional retelling of the Ramayana, Hanuma
 
 Devotional tradition understands this meeting as the unfolding of his divine purpose. Sugriv facilitates the encounter, while Jambavan later helps him recognize his strength. **Hanuman Ji's relationship with Shri Ram gives his knowledge, strength and actions their direction.**
 
+[Compare how the two tellings describe the first meeting](02-hanuman-ji-in-the-ramayana.md?lang=en#meeting-shri-ram).
+
 ## Looking ahead: later blessings and continuing presence
 
 His first meeting with Shri Ram begins the service celebrated throughout the Chalisa. Two later blessings help explain other names and gifts associated with him; their stories will return during the verse exploration.
@@ -100,12 +106,14 @@ His first meeting with Shri Ram begins the service celebrated throughout the Cha
 
 After Hanuman Ji crosses the ocean, he finds Sita in **Ashok Vatika**, a garden in Lanka where Ravan holds her captive. Hanuman Ji shows her Shri Ram's ring to assure her that he has come as Shri Ram's messenger. Sita, affectionately called **Sita Mata** and also known as **Janaki**, blesses him. ([Valmiki Ramayana, Sundara Kanda, sarga 36](https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga36/sundara_36_prose.htm), [Ramcharitmanas, Sundara Kanda, following doha 16](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Sundar-Kand.pdf#page=10))
 
+Read the available verses from Hanuman Ji's journey in [Sundar Kaand](https://hanumanji.ai/sundar-kaand/?lang=en).
+
 Before unpacking the verse:
 
 - **Siddhi (सिद्धि)** means **accomplishment or attainment**; here it refers to an extraordinary yogic ability. ([Sanskrit meaning](https://yogastudies.org/sanskrit/siddhi/))
 - **Nidhi (निधि)** means **treasure or a store of wealth**. ([Sanskrit meaning](https://kosha.sanskrit.today/word/sa/%E0%A4%A8%E0%A4%BF%E0%A4%A7%E0%A4%BF))
 
-Chaupai 31 says:
+[Chaupai 31](https://hanumanji.ai/chalisa/chaupai-31/?lang=en) says:
 
 > अष्ट सिद्धि नौ निधि के दाता।  
 > अस बर दीन जानकी माता॥
@@ -155,7 +163,7 @@ Hanuman Ji's extraordinary abilities arise from his divine origins and blessings
 > राम दूत अतुलित बल धामा। अंजनि पुत्र पवनसुत नामा॥
 >
 > *Ram doot atulit bal dhama, Anjani putra Pavansut nama.*  
-> — Chaupai 2
+> — [Chaupai 2](https://hanumanji.ai/chalisa/chaupai-02/?lang=en)
 
 The verse identifies him as Shri Ram's messenger, an abode of incomparable strength, Anjana's son and the son of Vayu. **Ram doot—Shri Ram's messenger—gives that strength its direction.**
 
@@ -170,6 +178,7 @@ Reflect privately or discuss:
 - Which part of Hanuman Ji's story connects with something you are experiencing?
 - Who helps you recognize your abilities? Whom could you encourage in turn?
 - Where do you need more courage, and where do you need more restraint?
+- Shri Ram's companions bring different gifts to a shared purpose. What ability could you use to help with something that matters to others?
 
 **A small step:** remind someone of an ability they may be overlooking, using a concrete example of something they have done. Consider how that encouragement could help them act.
 
